@@ -8,12 +8,8 @@
 #include "cs_util.h"
 #include "cs_i18n.h"
 
-#include <arpa/inet.h>
 #include <errno.h>
 #include <fcntl.h>
-#include <ifaddrs.h>
-#include <net/if.h>
-#include <netinet/in.h>
 #include <poll.h>
 #include <signal.h>
 #include <stdio.h>
@@ -331,8 +327,6 @@ background_failed:
 }
 
 static int cs_app_find_device_ip(char *buffer, size_t buffer_len) {
-    struct ifaddrs *ifaddr = NULL;
-    struct ifaddrs *ifa = NULL;
     const char *override = getenv("CS_DEVICE_IP");
 
     if (!buffer || buffer_len == 0) {
@@ -349,29 +343,8 @@ static int cs_app_find_device_ip(char *buffer, size_t buffer_len) {
     }
     return 0;
 #else
-    if (getifaddrs(&ifaddr) != 0) {
-        return -1;
-    }
-
-    for (ifa = ifaddr; ifa != NULL; ifa = ifa->ifa_next) {
-        if (!ifa->ifa_addr || ifa->ifa_addr->sa_family != AF_INET) {
-            continue;
-        }
-        if ((ifa->ifa_flags & IFF_UP) == 0 || (ifa->ifa_flags & IFF_LOOPBACK) != 0) {
-            continue;
-        }
-        if (!inet_ntop(AF_INET,
-                       &((struct sockaddr_in *) ifa->ifa_addr)->sin_addr,
-                       buffer,
-                       (socklen_t) buffer_len)) {
-            continue;
-        }
-        freeifaddrs(ifaddr);
-        return 0;
-    }
-
-    freeifaddrs(ifaddr);
-    return -1;
+    /* Prefer Wi-Fi/ethernet over USB gadget interfaces using the same ranking as server bind. */
+    return cs_server_find_best_ip(buffer, buffer_len);
 #endif
 }
 

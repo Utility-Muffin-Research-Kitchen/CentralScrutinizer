@@ -971,6 +971,55 @@ static int cs_server_bind_interface_priority(const char *name) {
     return 1;
 }
 
+int cs_server_find_best_ip(char *buffer, size_t buffer_len) {
+    struct ifaddrs *ifaddr = NULL;
+    struct ifaddrs *ifa = NULL;
+    char best_addr[64] = {0};
+    int best_priority = 0;
+
+    if (!buffer || buffer_len == 0) {
+        return -1;
+    }
+
+    if (getifaddrs(&ifaddr) == 0) {
+        for (ifa = ifaddr; ifa != NULL; ifa = ifa->ifa_next) {
+            char candidate[64];
+            int priority;
+
+            if (!ifa->ifa_addr || ifa->ifa_addr->sa_family != AF_INET) {
+                continue;
+            }
+            if ((ifa->ifa_flags & IFF_UP) == 0 || (ifa->ifa_flags & IFF_LOOPBACK) != 0) {
+                continue;
+            }
+
+            priority = cs_server_bind_interface_priority(ifa->ifa_name);
+            if (priority <= best_priority) {
+                continue;
+            }
+            if (!inet_ntop(AF_INET,
+                           &((struct sockaddr_in *) ifa->ifa_addr)->sin_addr,
+                           candidate,
+                           (socklen_t) sizeof(candidate))) {
+                continue;
+            }
+
+            snprintf(best_addr, sizeof(best_addr), "%s", candidate);
+            best_priority = priority;
+            if (priority >= 3) {
+                break;
+            }
+        }
+        freeifaddrs(ifaddr);
+    }
+
+    if (best_addr[0] == '\0') {
+        return -1;
+    }
+
+    return CS_SAFE_SNPRINTF(buffer, buffer_len, "%s", best_addr);
+}
+
 static int cs_server_copy_default_bind_addr(char *buffer, size_t buffer_len) {
     const char *override = getenv("CS_BIND_ADDR");
 
@@ -984,48 +1033,10 @@ static int cs_server_copy_default_bind_addr(char *buffer, size_t buffer_len) {
 #if defined(PLATFORM_MAC)
     return CS_SAFE_SNPRINTF(buffer, buffer_len, "%s", "127.0.0.1");
 #else
-    {
-        struct ifaddrs *ifaddr = NULL;
-        struct ifaddrs *ifa = NULL;
-        char best_addr[64] = {0};
-        int best_priority = 0;
-
-        if (getifaddrs(&ifaddr) == 0) {
-            for (ifa = ifaddr; ifa != NULL; ifa = ifa->ifa_next) {
-                int priority;
-
-                if (!ifa->ifa_addr || ifa->ifa_addr->sa_family != AF_INET) {
-                    continue;
-                }
-                if ((ifa->ifa_flags & IFF_UP) == 0 || (ifa->ifa_flags & IFF_LOOPBACK) != 0) {
-                    continue;
-                }
-
-                priority = cs_server_bind_interface_priority(ifa->ifa_name);
-                if (priority < best_priority) {
-                    continue;
-                }
-                if (!inet_ntop(AF_INET,
-                               &((struct sockaddr_in *) ifa->ifa_addr)->sin_addr,
-                               best_addr,
-                               (socklen_t) sizeof(best_addr))) {
-                    continue;
-                }
-
-                best_priority = priority;
-                if (priority >= 3) {
-                    break;
-                }
-            }
-            freeifaddrs(ifaddr);
-        }
-
-        if (best_addr[0] == '\0') {
-            return CS_SAFE_SNPRINTF(buffer, buffer_len, "%s", "127.0.0.1");
-        }
-
-        return CS_SAFE_SNPRINTF(buffer, buffer_len, "%s", best_addr);
+    if (cs_server_find_best_ip(buffer, buffer_len) == 0) {
+        return 0;
     }
+    return CS_SAFE_SNPRINTF(buffer, buffer_len, "%s", "127.0.0.1");
 #endif
 }
 

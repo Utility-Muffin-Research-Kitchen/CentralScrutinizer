@@ -2,7 +2,8 @@ SHELL := /bin/bash
 
 CC ?= aarch64-buildroot-linux-gnu-gcc
 STRIP ?= aarch64-buildroot-linux-gnu-strip
-BUILD_DIR ?= build/mlp1
+PLATFORM ?= mlp1
+BUILD_DIR ?= build/$(PLATFORM)
 CATASTROPHE_DIR ?= /workspace/Catastrophe
 MLP1_BUILD_PROFILE ?= release
 MLP1_FLAGS_MK ?= $(firstword $(wildcard /opt/mlp1-toolchain/umrk/mlp1-build-flags.mk /workspace/mlp1-toolchain/flags/mlp1-build-flags.mk ../mlp1-toolchain/flags/mlp1-build-flags.mk))
@@ -20,8 +21,14 @@ PKG_CONFIG ?= pkg-config
 SDL_CFLAGS := $(shell $(PKG_CONFIG) --cflags sdl2 SDL2_ttf SDL2_image)
 SDL_LDFLAGS := $(shell $(PKG_CONFIG) --libs sdl2 SDL2_ttf SDL2_image)
 
+ifeq ($(PLATFORM),rgdsplus)
+PLATFORM_DEFINE := -DPLATFORM_RGDSPLUS
+else
+PLATFORM_DEFINE := -DPLATFORM_MLP1
+endif
+
 CFLAGS := -std=gnu11 $(UMRK_MLP1_PROFILE_CFLAGS) -Wall -Wextra -Wno-unused-parameter \
-	-DPLATFORM_MLP1 -DNO_SSL -DCS_ENABLE_CATASTROPHE_UI -DUSE_WEBSOCKET -DHAVE_POLL \
+	$(PLATFORM_DEFINE) -DNO_SSL -DCS_ENABLE_CATASTROPHE_UI -DUSE_WEBSOCKET -DHAVE_POLL \
 	$(INCLUDES) $(SDL_CFLAGS)
 
 LDFLAGS := $(UMRK_MLP1_PROFILE_LDFLAGS) $(SDL_LDFLAGS) -lsqlite3 -lpthread -lutil -lm

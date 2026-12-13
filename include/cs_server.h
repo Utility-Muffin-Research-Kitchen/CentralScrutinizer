@@ -34,5 +34,6 @@ int cs_server_cookie_is_valid(const char *cookie_header);
 int cs_server_csrf_is_valid(const char *cookie_header, const char *csrf_header);
 int cs_server_request_csrf_is_valid(const struct mg_connection *conn, int allow_query_param);
 const char *cs_server_security_headers(void);
+int cs_server_find_best_ip(char *buffer, size_t buffer_len);
 
 #endif

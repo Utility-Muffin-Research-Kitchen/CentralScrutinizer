@@ -35,7 +35,7 @@ COMMON_INCLUDES := -Iinclude -Ithird_party/civetweb/include -I$(CATASTROPHE_DIR)
 SQLITE_LDFLAGS ?= -lsqlite3
 WEB_DEPS_STAMP := web/node_modules/next/package.json
 
-.PHONY: all mac mlp1 package package-platform package-mlp1 do-package-leaf clean test-native test-native-all test-smoke test-all web-install web-test web-build preview preview-clear-port i18n-pot i18n-web-json i18n-check
+.PHONY: all mac mlp1 rgdsplus package package-platform package-mlp1 package-rgdsplus do-package-leaf clean test-native test-native-all test-smoke test-all web-install web-test web-build preview preview-clear-port i18n-pot i18n-web-json i18n-check
 
 i18n-pot:
 	python3 tools/i18n-extract.py
@@ -54,14 +54,15 @@ mac:
 
 all: mlp1
 
-mlp1:
-	@mkdir -p $(BUILD_DIR)/mlp1
+mlp1 rgdsplus:
+	@mkdir -p $(BUILD_DIR)/$@
 	docker run --rm \
-		-v "$(WORKSPACE_ROOT)":/workspace \
+		-v "$(CURDIR)":/workspace/CentralScrutinizer \
+		-v "$(abspath $(CATASTROPHE_DIR))":/workspace/Catastrophe:ro \
 		-w /workspace/CentralScrutinizer \
 		-e MLP1_BUILD_PROFILE="$(MLP1_BUILD_PROFILE)" \
 		$(MLP1_TOOLCHAIN_IMAGE) \
-		make -f ports/mlp1/Makefile BUILD_DIR=/workspace/CentralScrutinizer/$(BUILD_DIR)/mlp1
+		make -f ports/mlp1/Makefile PLATFORM=$@ BUILD_DIR=/workspace/CentralScrutinizer/$(BUILD_DIR)/$@ CATASTROPHE_DIR=/workspace/Catastrophe
 
 test-native:
 	@if [ -z "$(strip $(TEST))" ]; then \
@@ -108,6 +109,9 @@ web-build: $(WEB_DEPS_STAMP)
 package-mlp1: i18n-check mlp1 web-build
 	@$(MAKE) do-package-leaf PLATFORM=mlp1 BIN_SRC=$(BUILD_DIR)/mlp1/$(APP_NAME)
 
+package-rgdsplus: i18n-check rgdsplus web-build
+	@$(MAKE) do-package-leaf PLATFORM=rgdsplus BIN_SRC=$(BUILD_DIR)/rgdsplus/$(APP_NAME)
+
 package-local: i18n-check mac web-build
 	@$(MAKE) do-package-leaf PLATFORM=mac BIN_SRC=$(BUILD_DIR)/mac/$(APP_NAME)
 
@@ -115,6 +119,7 @@ package-platform:
 	@test -n "$(PLATFORM)" || { echo "usage: make package-platform PLATFORM=<platform>" >&2; exit 1; }
 	@case "$(PLATFORM)" in \
 		mlp1) $(MAKE) package-mlp1 ;; \
+		rgdsplus) $(MAKE) package-rgdsplus ;; \
 		*) echo "unsupported CentralScrutinizer package platform: $(PLATFORM)" >&2; exit 1 ;; \
 	esac
 
@@ -127,12 +132,18 @@ do-package-leaf:
 	@mkdir -p "$(BUILD_DIR)/$(PLATFORM)/package/$(LEAF_PAK_DIR_NAME)/bin" "$(BUILD_DIR)/$(PLATFORM)/package/$(LEAF_PAK_DIR_NAME)/resources/web" "$(BUILD_DIR)/$(PLATFORM)/package/$(LEAF_PAK_DIR_NAME)/resources/i18n"
 	@cp "$(BIN_SRC)" "$(BUILD_DIR)/$(PLATFORM)/package/$(LEAF_PAK_DIR_NAME)/bin/$(APP_NAME)"
 	@cp launch.sh pak.json "$(BUILD_DIR)/$(PLATFORM)/package/$(LEAF_PAK_DIR_NAME)/"
+	@if [ "$(PLATFORM)" != "mlp1" ]; then \
+		python3 -c 'import json, sys; p = sys.argv[1]; d = json.load(open(p, encoding="utf-8")); d["platform"] = sys.argv[2]; open(p, "w", encoding="utf-8").write(json.dumps(d, indent=2, ensure_ascii=False) + "\n")' \
+			"$(BUILD_DIR)/$(PLATFORM)/package/$(LEAF_PAK_DIR_NAME)/pak.json" "$(PLATFORM)"; \
+	fi
 	@cp -a i18n/. "$(BUILD_DIR)/$(PLATFORM)/package/$(LEAF_PAK_DIR_NAME)/resources/i18n/"
-	@if [ "$(PLATFORM)" = "mlp1" ]; then \
+	@if [ "$(PLATFORM)" = "mlp1" ] || [ "$(PLATFORM)" = "rgdsplus" ]; then \
+		target_soc="$(UMRK_MLP1_TARGET_SOC)"; \
+		if [ "$(PLATFORM)" = "rgdsplus" ]; then target_soc="rk3568"; fi; \
 		{ \
 			printf '{\n'; \
-			printf '  "platform": "mlp1",\n'; \
-			printf '  "target_soc": "%s",\n' "$(UMRK_MLP1_TARGET_SOC)"; \
+			printf '  "platform": "%s",\n' "$(PLATFORM)"; \
+			printf '  "target_soc": "%s",\n' "$$target_soc"; \
 			printf '  "target_cpu": "%s",\n' "$(UMRK_MLP1_TARGET_CPU)"; \
 			printf '  "build_profile": "%s",\n' "$(MLP1_BUILD_PROFILE)"; \
 			printf '  "cflags": "%s",\n' "$(UMRK_MLP1_PROFILE_CFLAGS)"; \

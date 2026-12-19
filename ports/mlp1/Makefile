@@ -6,7 +6,7 @@ PLATFORM ?= mlp1
 BUILD_DIR ?= build/$(PLATFORM)
 CATASTROPHE_DIR ?= /workspace/Catastrophe
 MLP1_BUILD_PROFILE ?= release
-MLP1_FLAGS_MK ?= $(firstword $(wildcard /opt/mlp1-toolchain/umrk/mlp1-build-flags.mk /workspace/mlp1-toolchain/flags/mlp1-build-flags.mk ../mlp1-toolchain/flags/mlp1-build-flags.mk))
+MLP1_FLAGS_MK ?= $(firstword $(wildcard $(or $(TOOLCHAIN_DIR),/opt/xylem-toolchain)/umrk/mlp1-build-flags.mk /workspace/xylem-toolchain/flags/umrk-build-flags.mk ../xylem-toolchain/flags/umrk-build-flags.mk))
 ifneq ($(MLP1_FLAGS_MK),)
 include $(MLP1_FLAGS_MK)
 else

@@ -165,19 +165,19 @@ int main(void) {
     assert(strcmp(resolved_relative, "Roms/GBA/Pokemon Emerald.gba") == 0);
     assert(resolved_source == &paths.sources[0]);
 
-    setenv("SDCARD_PATHS", "/mnt/sdcard:/media/sdcard1", 1);
+    setenv("SDCARD_PATHS", "/mnt/sdcard:/roms", 1);
     setenv("CS_SOURCE_TEST_AVAILABLE", "all", 1);
-    setenv("ROMS_PATHS", "/mnt/sdcard/Roms:/media/sdcard1/Roms", 1);
-    setenv("IMAGES_PATHS", "/mnt/sdcard/Images:/media/sdcard1/Images", 1);
+    setenv("ROMS_PATHS", "/mnt/sdcard/Roms:/roms/Roms", 1);
+    setenv("IMAGES_PATHS", "/mnt/sdcard/Images:/roms/Images", 1);
     setenv("CS_WEB_ROOT", "custom/web/root", 1);
 
     fill_sentinel(&paths);
     assert(cs_paths_init(&paths) == 0);
     assert(paths.source_count == 2);
     assert(strcmp(paths.sources[0].alias, "sdcard") == 0);
-    assert(strcmp(paths.sources[1].alias, "sdcard1") == 0);
-    assert(strcmp(paths.sources[1].roms_root, "/media/sdcard1/Roms") == 0);
-    assert(strcmp(paths.sources[1].images_root, "/media/sdcard1/Images") == 0);
+    assert(strcmp(paths.sources[1].alias, "roms") == 0);
+    assert(strcmp(paths.sources[1].roms_root, "/roms/Roms") == 0);
+    assert(strcmp(paths.sources[1].images_root, "/roms/Images") == 0);
     resolved_source = NULL;
     assert(cs_paths_resolve_files_path(&paths,
                                        "sdcard/Roms/GBA/Pokemon Emerald.gba",
@@ -192,14 +192,14 @@ int main(void) {
     assert(resolved_source == &paths.sources[0]);
     resolved_source = NULL;
     assert(cs_paths_resolve_files_path(&paths,
-                                       "sdcard1/Apps/mlp1/CentralScrutinizer.pak/pak.json",
+                                       "roms/Apps/mlp1/CentralScrutinizer.pak/pak.json",
                                        resolved_root,
                                        sizeof(resolved_root),
                                        resolved_relative,
                                        sizeof(resolved_relative),
                                        &resolved_source)
            == 0);
-    assert(strcmp(resolved_root, "/media/sdcard1") == 0);
+    assert(strcmp(resolved_root, "/roms") == 0);
     assert(strcmp(resolved_relative, "Apps/mlp1/CentralScrutinizer.pak/pak.json") == 0);
     assert(resolved_source == &paths.sources[1]);
     assert(cs_paths_resolve_files_path(&paths,

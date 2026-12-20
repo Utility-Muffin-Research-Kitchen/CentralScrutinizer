@@ -34,24 +34,6 @@ static void cs_ipc_copy_status(char *status, size_t status_size, const char *mes
     snprintf(status, status_size, "%s", message ? message : "");
 }
 
-static const char *cs_ipc_env_first(const char *first_name, const char *second_name) {
-    const char *value = NULL;
-
-    if (first_name) {
-        value = getenv(first_name);
-        if (value && value[0] != '\0') {
-            return value;
-        }
-    }
-    if (second_name) {
-        value = getenv(second_name);
-        if (value && value[0] != '\0') {
-            return value;
-        }
-    }
-    return NULL;
-}
-
 static const char *cs_ipc_tmpdir(void) {
     const char *tmpdir = getenv("TMPDIR");
 
@@ -76,8 +58,8 @@ static const char *cs_ipc_username(void) {
 #endif
 
 static int cs_jawaka_socket_path(char *buffer, size_t buffer_size) {
-    const char *override = cs_ipc_env_first("JAWAKA_SOCKET_PATH", "JAWAKAD_SOCKET_PATH");
-    const char *runtime = cs_ipc_env_first("UMRK_RUNTIME_PATH", "JAWAKA_RUNTIME_DIR");
+    const char *override = getenv("UMRK_DAEMON_SOCKET");
+    const char *runtime = getenv("UMRK_RUNTIME_PATH");
     int written;
 
     if (!buffer || buffer_size == 0) {
@@ -335,8 +317,6 @@ void cs_jawaka_read_library_caps(cs_jawaka_library_caps *caps) {
     cJSON_ArrayForEach(item, list) {
         if (cJSON_IsString(item) && strcmp(item->valuestring, "user_synopsis") == 0) {
             caps->user_synopsis = 1;
-        } else if (cJSON_IsString(item) && strcmp(item->valuestring, "metadata_changed") == 0) {
-            caps->metadata_changed = 1;
         } else if (cJSON_IsString(item) && strcmp(item->valuestring, "sort_rank") == 0) {
             caps->sort_rank = 1;
         } else if (cJSON_IsString(item) && strcmp(item->valuestring, "folder_rows") == 0) {
@@ -384,12 +364,7 @@ int cs_jawaka_notify_library_metadata(const cs_jawaka_library_caps *caps) {
     if (!caps || !caps->reachable || cs_jawaka_socket_path(socket_path, sizeof(socket_path)) != 0) {
         return -1;
     }
-    /* A release without the message reloads only after a scan. */
-    if (cs_ipc_request(socket_path,
-                       caps->metadata_changed ? "{\"type\":\"library-metadata-changed\"}"
-                                              : "{\"type\":\"scan-library\"}",
-                       &response_text)
-        != 0) {
+    if (cs_ipc_request(socket_path, "{\"type\":\"library-metadata-changed\"}", &response_text) != 0) {
         return -1;
     }
     response = cJSON_Parse(response_text);
@@ -405,9 +380,6 @@ int cs_jawaka_request_library_rescan(char *status, size_t status_size) {
     char socket_path[CS_PATH_MAX];
     char *response_text = NULL;
     cJSON *response = NULL;
-    const cJSON *game_count;
-    const cJSON *app_count;
-    int rc = -1;
 
     cs_ipc_copy_status(status, status_size, "");
 
@@ -434,19 +406,6 @@ int cs_jawaka_request_library_rescan(char *status, size_t status_size) {
         return -1;
     }
 
-    game_count = cJSON_GetObjectItemCaseSensitive(response, "game_count");
-    app_count = cJSON_GetObjectItemCaseSensitive(response, "app_count");
-    if (status && status_size > 0 && cJSON_IsNumber(game_count) && cJSON_IsNumber(app_count)) {
-        snprintf(status,
-                 status_size,
-                 "scan complete: %d games, %d apps",
-                 game_count->valueint,
-                 app_count->valueint);
-        rc = 0;
-    } else {
-        rc = cs_jawaka_wait_for_library_rescan(socket_path, status, status_size);
-    }
-
     cJSON_Delete(response);
-    return rc;
+    return cs_jawaka_wait_for_library_rescan(socket_path, status, status_size);
 }

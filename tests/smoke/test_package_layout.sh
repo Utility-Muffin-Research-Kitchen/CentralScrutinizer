@@ -31,13 +31,13 @@ test -f "$PAK_DIR/resources/web/index.html"
 test -x "$PAK_DIR/bin/central-scrutinizer"
 test -x "$PAK_DIR/launch.sh"
 diff -qr web/out "$PAK_DIR/resources/web" >/dev/null
-grep -Fq '"platform": "mlp1"' "$PAK_DIR/pak.json"
-grep -Fq '"pak_version": "0.1.8"' "$PAK_DIR/pak.json"
+grep -Fq '"platform": "mac"' "$PAK_DIR/pak.json"
+diff <(grep -v '"platform"' pak.json) <(grep -v '"platform"' "$PAK_DIR/pak.json")
 grep -Fq '"min_jawaka_version": "0.0.1"' "$PAK_DIR/pak.json"
 
 (
     cd "$PAK_DIR"
-    ./launch.sh --headless --port "$PORT" --sdcard "$SDCARD_ROOT"
+    PLATFORM=mac ./launch.sh --headless --port "$PORT" --sdcard "$SDCARD_ROOT"
 ) &
 SERVER_PID=$!
 

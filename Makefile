@@ -16,7 +16,6 @@ UMRK_MLP1_TARGET_CPU ?= cortex-a55
 UMRK_MLP1_PROFILE_CFLAGS ?= -O2 -mcpu=cortex-a55 -mtune=cortex-a55 -ffunction-sections -fdata-sections -DNDEBUG
 UMRK_MLP1_PROFILE_LDFLAGS ?= -Wl,--gc-sections
 endif
-ADB ?= adb
 SDL_AVAILABLE := $(shell pkg-config --exists sdl2 SDL2_ttf SDL2_image 2>/dev/null && echo 1 || echo 0)
 ifeq ($(SDL_AVAILABLE),1)
 	SDL_CFLAGS := $(shell pkg-config --cflags sdl2 SDL2_ttf SDL2_image)

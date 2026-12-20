@@ -111,7 +111,7 @@ for _ in $(seq 1 50); do
 done
 [ -S "$SOCKET" ]
 
-JAWAKA_SOCKET_PATH="$SOCKET" UMRK_INTERNAL_DATA_PATH="$(dirname "$DB")" CS_PAIRING_CODE=7391 \
+UMRK_DAEMON_SOCKET="$SOCKET" UMRK_INTERNAL_DATA_PATH="$(dirname "$DB")" CS_PAIRING_CODE=7391 \
     ./build/mac/central-scrutinizer --headless --port "$PORT" \
     --web-root web/out --sdcard "$SDCARD_ROOT" >"$WORK_DIR/server.log" 2>&1 &
 SERVER_PID=$!
@@ -195,14 +195,14 @@ set_daemon '{"caps":["user_synopsis","metadata_changed"],"reject":true}'
 expect_status "$(post "$(title_change '"Saved anyway"' '"My Zelda"')")" 200 '"refreshed":false'
 [ "$(db_value display_name)" = "Saved anyway" ]
 
-# Reset removes the row. A Leaf without the message refreshes through a scan.
+# Reset removes the row. The launcher is told the same way whatever it lists.
 set_daemon '{}'
 : > "$FAKE_LOG"
 expect_status "$(post "$(title_change null '"Saved anyway"')")" 200 '"refreshed":true'
 [ "$(db_value display_name)" = "<none>" ]
-grep -Fxq 'scan-library' "$FAKE_LOG"
+grep -Fxq 'library-metadata-changed' "$FAKE_LOG"
 
-# That Leaf wouldn't show a description override, so it isn't offered or accepted.
+# A Leaf without user_synopsis wouldn't show a description override, so it isn't offered or accepted.
 curl -sf -b "$COOKIE_JAR" -H "X-CS-CSRF: $CSRF" "$BASE/api/library/games?tag=GBA" | grep -Fq '"descriptionSupported":false'
 DESCRIPTION='{"tag":"GBA","changes":[{"source":"primary","path":"GBA/Zelda.gba","cardKey":null,"field":"description","value":"Mine","expected":null}]}'
 expect_status "$(post "$DESCRIPTION")" 400 '"error":"description_unsupported"'

@@ -4,12 +4,11 @@
 #include <stddef.h>
 
 /* What a library editor needs to know from the running daemon. All zero when it can't
- * be reached, or for what a release from before metadata_caps doesn't report. */
+ * be reached. */
 typedef struct cs_jawaka_library_caps {
     int reachable;
     int scan_busy;
     int user_synopsis;
-    int metadata_changed;
     int sort_rank;
     int folder_rows;
 } cs_jawaka_library_caps;

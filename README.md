@@ -33,7 +33,7 @@ make package-platform PLATFORM=mlp1
 The MLP1 build uses the workspace toolchain image:
 
 ```sh
-MLP1_TOOLCHAIN_IMAGE=ghcr.io/utility-muffin-research-kitchen/mlp1-toolchain:local make package-platform PLATFORM=mlp1
+MLP1_TOOLCHAIN_IMAGE=ghcr.io/utility-muffin-research-kitchen/xylem-toolchain:local make package-platform PLATFORM=mlp1
 ```
 
 The packaged app is written to:

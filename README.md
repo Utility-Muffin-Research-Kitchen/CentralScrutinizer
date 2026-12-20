@@ -1,6 +1,6 @@
 # The Central Scrutinizer
 
-Central Scrutinizer is a device-hosted web manager for Leaf handhelds. This fork currently targets the Miniloong Pocket 1 (`mlp1`) on stock firmware through Leaf, while keeping the app/platform boundary ready for future Leaf ports.
+Central Scrutinizer is a device-hosted web manager for Leaf handhelds running xylem, supporting the Miniloong Pocket 1 (`mlp1`) and the Anbernic RG DS Plus (`rgdsplus`).
 
 Launch it on the handheld, open the URL shown on screen from another browser on the same local network, and manage library files from the browser.
 
@@ -28,9 +28,10 @@ Central Scrutinizer depends on the sibling Catastrophe checkout from the UMRK wo
 ```sh
 make mac
 make package-platform PLATFORM=mlp1
+make package-platform PLATFORM=rgdsplus
 ```
 
-The MLP1 build uses the workspace toolchain image:
+Device builds use the workspace xylem toolchain image:
 
 ```sh
 MLP1_TOOLCHAIN_IMAGE=ghcr.io/utility-muffin-research-kitchen/xylem-toolchain:local make package-platform PLATFORM=mlp1
@@ -39,7 +40,7 @@ MLP1_TOOLCHAIN_IMAGE=ghcr.io/utility-muffin-research-kitchen/xylem-toolchain:loc
 The packaged app is written to:
 
 ```text
-build/mlp1/package/CentralScrutinizer.pak
+build/<PLATFORM>/package/CentralScrutinizer.pak
 ```
 
 ## Leaf Install
@@ -47,21 +48,22 @@ build/mlp1/package/CentralScrutinizer.pak
 Leaf owns staging. From the sibling `Leaf/` repo:
 
 ```sh
-make stage-app APP=CentralScrutinizer DEVICE=mlp1
+xylem/stage-xylem.sh --platform mlp1 --bundled
+xylem/stage-xylem.sh --platform rgdsplus --bundled
 ```
 
 The app is installed as:
 
 ```text
-Apps/mlp1/CentralScrutinizer.pak/
+Apps/<PLATFORM>/CentralScrutinizer.pak/
 ```
 
-`launch.sh` sources Leaf's platform environment when present and falls back to the MLP1 defaults:
+`launch.sh` requires `PLATFORM` (set by Leaf or inferred from the `Apps/<PLATFORM>/*.pak` install path), sources Leaf's platform environment (`$SDCARD_PATH/.system/leaf/platforms/$PLATFORM/launcher/env.sh`) when present, and fills any missing path defaults:
 
 - `SDCARD_PATH=/mnt/sdcard`
-- `UMRK_PLATFORM_PATH=$SDCARD_PATH/.system/leaf/platforms/mlp1`
+- `UMRK_PLATFORM_PATH=$SDCARD_PATH/.system/leaf/platforms/$PLATFORM`
 - `SYSTEM_PATH=$UMRK_PLATFORM_PATH` compatibility alias
-- `USERDATA_PATH=$SDCARD_PATH/.userdata/mlp1` (durable user/app data at the SD root, not under the release-managed `.system` tree)
+- `USERDATA_PATH=$SDCARD_PATH/.userdata/$PLATFORM` (durable user/app data at the SD root, not under the release-managed `.system` tree)
 - `SHARED_USERDATA_PATH=$SDCARD_PATH/.userdata/shared`
 - `CORES_PATH=$UMRK_PLATFORM_PATH/cores`
 - `INFO_PATH=$UMRK_PLATFORM_PATH/info`
@@ -86,10 +88,10 @@ The Leaf fork uses these SD card locations:
 - `States/`
 - `BIOS/`
 - `Cheats/`
-- `.system/leaf/platforms/mlp1/cores/`
-- `.system/leaf/platforms/mlp1/info/`
-- `.userdata/mlp1/CentralScrutinizer/`
-- `.userdata/mlp1/logs/`
+- `.system/leaf/platforms/<PLATFORM>/cores/`
+- `.system/leaf/platforms/<PLATFORM>/info/`
+- `.userdata/<PLATFORM>/CentralScrutinizer/`
+- `.userdata/<PLATFORM>/logs/`
 
 ## Tests
 

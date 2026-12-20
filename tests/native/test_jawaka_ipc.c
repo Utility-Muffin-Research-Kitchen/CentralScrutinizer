@@ -126,6 +126,14 @@ static void make_socket_fixture(char *directory,
     assert(snprintf(socket_path, socket_path_size, "%s/jawakad.sock", directory) > 0);
 }
 
+static void clear_ipc_env(void) {
+    unsetenv("UMRK_DAEMON_SOCKET");
+    unsetenv("UMRK_RUNTIME_PATH");
+    unsetenv("JAWAKA_SOCKET_PATH");
+    unsetenv("JAWAKAD_SOCKET_PATH");
+    unsetenv("JAWAKA_RUNTIME_DIR");
+}
+
 static void test_waits_for_async_scan_completion(void) {
     const fake_exchange exchanges[] = {
         {"scan-library", "{\"type\":\"ok\",\"action\":\"scan-library started\"}"},
@@ -137,39 +145,74 @@ static void test_waits_for_async_scan_completion(void) {
     char status[256];
     pid_t child;
 
+    clear_ipc_env();
     make_socket_fixture(directory, sizeof(directory), socket_path, sizeof(socket_path));
     child = start_fake_server(socket_path, exchanges, sizeof(exchanges) / sizeof(exchanges[0]));
-    assert(setenv("JAWAKA_SOCKET_PATH", socket_path, 1) == 0);
+    assert(setenv("UMRK_DAEMON_SOCKET", socket_path, 1) == 0);
 
     assert(cs_jawaka_request_library_rescan(status, sizeof(status)) == 0);
     assert(strcmp(status, "scan complete") == 0);
 
-    unsetenv("JAWAKA_SOCKET_PATH");
+    clear_ipc_env();
     finish_fake_server(child, socket_path, directory);
 }
 
-static void test_accepts_legacy_synchronous_scan_reply(void) {
+static void test_reads_caps_and_notifies_via_umrk_runtime_path(void) {
     const fake_exchange exchanges[] = {
-        {"scan-library", "{\"type\":\"ok\",\"game_count\":12,\"app_count\":3}"},
+        {"library-status",
+         "{\"type\":\"library-status\",\"scan_running\":false,\"pending_rescan\":false,"
+         "\"metadata_caps\":[\"user_synopsis\",\"sort_rank\",\"folder_rows\"]}"},
+        {"library-metadata-changed", "{\"type\":\"ok\"}"},
     };
     char directory[128];
     char socket_path[256];
-    char status[256];
+    cs_jawaka_library_caps caps;
     pid_t child;
 
+    clear_ipc_env();
     make_socket_fixture(directory, sizeof(directory), socket_path, sizeof(socket_path));
     child = start_fake_server(socket_path, exchanges, sizeof(exchanges) / sizeof(exchanges[0]));
-    assert(setenv("JAWAKA_SOCKET_PATH", socket_path, 1) == 0);
+    assert(setenv("UMRK_RUNTIME_PATH", directory, 1) == 0);
 
-    assert(cs_jawaka_request_library_rescan(status, sizeof(status)) == 0);
-    assert(strcmp(status, "scan complete: 12 games, 3 apps") == 0);
+    cs_jawaka_read_library_caps(&caps);
+    assert(caps.reachable == 1);
+    assert(caps.scan_busy == 0);
+    assert(caps.user_synopsis == 1);
+    assert(caps.sort_rank == 1);
+    assert(caps.folder_rows == 1);
+    assert(cs_jawaka_notify_library_metadata(&caps) == 0);
 
-    unsetenv("JAWAKA_SOCKET_PATH");
+    clear_ipc_env();
     finish_fake_server(child, socket_path, directory);
+}
+
+static void test_unreachable_daemon_reports_zero_caps(void) {
+    char directory[128];
+    char socket_path[256];
+    char status[256];
+    cs_jawaka_library_caps caps;
+
+    clear_ipc_env();
+    make_socket_fixture(directory, sizeof(directory), socket_path, sizeof(socket_path));
+    assert(setenv("UMRK_DAEMON_SOCKET", socket_path, 1) == 0);
+
+    cs_jawaka_read_library_caps(&caps);
+    assert(caps.reachable == 0);
+    assert(caps.scan_busy == 0);
+    assert(caps.user_synopsis == 0);
+    assert(caps.sort_rank == 0);
+    assert(caps.folder_rows == 0);
+    assert(cs_jawaka_notify_library_metadata(&caps) == -1);
+    assert(cs_jawaka_request_library_rescan(status, sizeof(status)) == -1);
+    assert(strcmp(status, "jawakad unavailable") == 0);
+
+    clear_ipc_env();
+    assert(rmdir(directory) == 0);
 }
 
 int main(void) {
     test_waits_for_async_scan_completion();
-    test_accepts_legacy_synchronous_scan_reply();
+    test_reads_caps_and_notifies_via_umrk_runtime_path();
+    test_unreachable_daemon_reports_zero_caps();
     return 0;
 }

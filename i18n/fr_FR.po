@@ -1,0 +1,1412 @@
+# French translation for CentralScrutinizer.
+# Contributed by RobinC (Jawaka#293), 2026-11-28.
+# On import: "Search Tree" reads as the button it is.
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: fr_FR\n"
+
+msgid "Central Scrutinizer"
+msgstr "Central Scrutinizer"
+
+msgid "Enabling this will temporarily change the launcher's screen timeout setting while Central Scrutinizer runs in background mode. The previous timeout is restored when background mode ends."
+msgstr "Activer cette option modifiera temporairement le délai d’extinction de l’écran du lanceur pendant que Central Scrutinizer fonctionne en arrière-plan. Le délai précédent sera rétabli à la fin du mode arrière-plan."
+
+msgid "Trusted clients are remembered. Pairing codes refresh after each use. Press Y to add another client."
+msgstr "Les clients approuvés sont mémorisés. Les codes d’association sont renouvelés après chaque utilisation. Appuyez sur Y pour ajouter un autre client."
+
+msgid "Open the URL in a browser or press Y for QR pairing. Pairing codes are single-use and refresh automatically."
+msgstr "Ouvrez l’URL dans un navigateur ou appuyez sur Y pour l'association par QR code. Les codes d’association ne sont utilisables qu’une fois et sont renouvelés automatiquement."
+
+msgid "Could not save setting."
+msgstr "Impossible d’enregistrer le paramètre."
+
+msgid "Could not save the terminal setting."
+msgstr "Impossible d’enregistrer le paramètre du terminal."
+
+msgid "Could not save the background keep-awake setting."
+msgstr "Impossible d’enregistrer le paramètre de maintien en éveil en arrière-plan."
+
+msgid "The QR code is too large to render on this screen."
+msgstr "Le QR code est trop grand pour être affiché sur cet écran."
+
+msgid "Could not generate a pairing QR code."
+msgstr "Impossible de générer un QR code d’association."
+
+msgid "Run in Background requires at least one trusted browser."
+msgstr "Le mode Exécution en arrière-plan nécessite au moins un navigateur approuvé."
+
+msgid "This screen refreshes automatically after a client pairs. Press Y to generate a new QR code for another trusted client."
+msgstr "Cet écran s’actualise automatiquement lorsqu’un client s’associe. Appuyez sur Y pour générer un nouveau QR code destiné à un autre client approuvé."
+
+msgid "Open the URL in a browser and enter the PIN once, or press Y for a QR code. PINs and QR links are single-use."
+msgstr "Ouvrez l’URL dans un navigateur et saisissez le code PIN une seule fois, ou appuyez sur Y pour obtenir un QR code. Les codes PIN et les liens QR ne sont utilisables qu’une fois."
+
+msgid "Trusted browsers stay connected in background mode.\n\nNew pairing is disabled until you reopen the app. Reopening it stops background mode and brings back pairing and settings. Active terminal sessions may need to reconnect."
+msgstr "Les navigateurs approuvés restent connectés en mode arrière-plan.\n\nToute nouvelle association est désactivée jusqu’à ce que vous rouvriez l’application. La réouverture de l’application arrête le mode arrière-plan et rétablit l’association et les paramètres. Les sessions de terminal actives peuvent devoir se reconnecter."
+
+msgid "Server"
+msgstr "Serveur"
+
+msgid "QR"
+msgstr "QR"
+
+msgid "Pairing"
+msgstr "Association"
+
+msgid "Settings"
+msgstr "Paramètres"
+
+msgid "Exit"
+msgstr "Quitter"
+
+msgid "Retry"
+msgstr "Réessayer"
+
+msgid "Back"
+msgstr "Retour"
+
+msgid "Refresh"
+msgstr "Actualiser"
+
+msgid "Choose"
+msgstr "Choisir"
+
+msgid "Cancel"
+msgstr "Annuler"
+
+msgid "Enable"
+msgstr "Activer"
+
+msgid "Run"
+msgstr "Exécuter"
+
+msgid "Disabled"
+msgstr "Désactivé"
+
+msgid "Enabled"
+msgstr "Activé"
+
+msgid "Terminal"
+msgstr "Terminal"
+
+msgid "Keep Awake in Background"
+msgstr "Maintenir éveillé en arrière-plan"
+
+msgid "Revoke Trusted Browsers"
+msgstr "Révoquer les navigateurs approuvés"
+
+msgid "Run in Background"
+msgstr "Exécuter en arrière-plan"
+
+msgid "Pair by QR"
+msgstr "Associer par QR code"
+
+msgid "Connect Wi-Fi from the launcher first."
+msgstr "Connectez d’abord le Wi-Fi depuis le lanceur."
+
+msgid "Valid for %d minutes or until it is used."
+msgstr "Valide pendant %d minutes ou jusqu’à son utilisation."
+
+msgid "URL"
+msgstr "URL"
+
+msgid "Code"
+msgstr "Code"
+
+msgid "Trusted Clients"
+msgstr "Clients approuvés"
+
+msgid "Status"
+msgstr "État"
+
+msgid "Loading..."
+msgstr "Chargement…"
+
+msgid "Search"
+msgstr "Rechercher"
+
+msgid "Save States"
+msgstr "États de sauvegarde"
+
+msgid "Loading save states..."
+msgstr "Chargement des états de sauvegarde…"
+
+msgid "File Browser"
+msgstr "Explorateur de fichiers"
+
+msgid "Log Viewer"
+msgstr "Visionneuse de journaux"
+
+msgid "Mac Dot Cleanup"
+msgstr "Nettoyage des fichiers parasites Mac"
+
+msgid "Scan SD storage for safe macOS transfer artifacts including `.DS_Store`, AppleDouble `._*` sidecars, Spotlight or Finder metadata folders, and `__MACOSX` directories. Matches inside `__MACOSX` are removed along with the folder."
+msgstr "Analysez le stockage SD à la recherche de fichiers macOS pouvant être supprimés sans risque, notamment `.DS_Store`, les fichiers AppleDouble `._*`, les dossiers de métadonnées Spotlight ou Finder et les répertoires `__MACOSX`. Les éléments trouvés dans `__MACOSX` sont supprimés avec ce dossier."
+
+msgid "macOS transfer artifacts. Clean Now only removes the listed items; refresh after cleanup to scan for the rest."
+msgstr "Éléments résiduels de transfert macOS. « Nettoyer maintenant » supprime uniquement les éléments répertoriés ; actualisez après le nettoyage pour rechercher les autres."
+
+msgid "Tools"
+msgstr "Outils"
+
+msgid "Upload"
+msgstr "Envoyer"
+
+msgid "Download"
+msgstr "Télécharger"
+
+msgid "Delete"
+msgstr "Supprimer"
+
+msgid "Rename"
+msgstr "Renommer"
+
+msgid "Move"
+msgstr "Déplacer"
+
+msgid "Preview"
+msgstr "Aperçu"
+
+msgid "Close"
+msgstr "Fermer"
+
+msgid "Open"
+msgstr "Ouvrir"
+
+msgid "Select all"
+msgstr "Tout sélectionner"
+
+msgid "Select none"
+msgstr "Ne rien sélectionner"
+
+msgid "Yes"
+msgstr "Oui"
+
+msgid "The Central Scrutinizer"
+msgstr "The Central Scrutinizer"
+
+msgid "Device Library Workspace"
+msgstr "Espace de travail de la bibliothèque de l’appareil"
+
+msgid "Library"
+msgstr "Bibliothèque"
+
+msgid "Disconnect"
+msgstr "Déconnecter"
+
+msgid "No active transfers"
+msgstr "Aucun transfert actif"
+
+msgid "Please enter the PIN shown on the device."
+msgstr "Veuillez saisir le code PIN affiché sur l’appareil."
+
+msgid "Background mode is active on the handheld."
+msgstr "Le mode arrière-plan est actif sur l’appareil portable."
+
+msgid "Pairing code"
+msgstr "Code d’association"
+
+msgid "Pairing..."
+msgstr "Association…"
+
+msgid "Pair Browser"
+msgstr "Associer le navigateur"
+
+msgid "Reopen the app on the handheld to pair a browser or change device settings."
+msgstr "Rouvrez l’application sur l’appareil portable pour associer un navigateur ou modifier les paramètres de l’appareil."
+
+msgid "Connection lost"
+msgstr "Connexion perdue"
+
+msgid "The handheld app is unavailable."
+msgstr "L’application de l’appareil est indisponible."
+
+msgid "Work is paused until the device app reconnects. This page keeps retrying automatically every 2 seconds."
+msgstr "Les opérations sont suspendues jusqu’à ce que l’application de l’appareil se reconnecte. Cette page réessaie automatiquement toutes les 2 secondes."
+
+msgid "Keep this tab open. Your current workspace will resume in place as soon as the connection returns."
+msgstr "Gardez cet onglet ouvert. Votre espace de travail actuel reprendra au même endroit dès que la connexion sera rétablie."
+
+msgid "and"
+msgstr "et"
+
+msgid "file"
+msgstr "fichier"
+
+msgid "files"
+msgstr "fichiers"
+
+msgid "folder"
+msgstr "dossier"
+
+msgid "folders"
+msgstr "dossiers"
+
+msgid "item"
+msgstr "élément"
+
+msgid "Uploading"
+msgstr "Envoi en cours"
+
+msgid "Moving"
+msgstr "Déplacement en cours"
+
+msgid "Deleting"
+msgstr "Suppression en cours"
+
+msgid "of"
+msgstr "sur"
+
+msgid "more"
+msgstr "de plus"
+
+msgid "Platforms"
+msgstr "Plateformes"
+
+msgid "Browse library content by platform family."
+msgstr "Parcourez le contenu de la bibliothèque par famille de plateformes."
+
+msgid "Show empty consoles"
+msgstr "Afficher les consoles vides"
+
+msgid "visible systems"
+msgstr "systèmes visibles"
+
+msgid "Platform catalog unavailable:"
+msgstr "Catalogue des plateformes indisponible :"
+
+msgid "Loading platforms..."
+msgstr "Chargement des plateformes…"
+
+msgid "Loading more platforms..."
+msgstr "Chargement d’autres plateformes…"
+
+msgid "Workspace"
+msgstr "Espace de travail"
+
+msgid "Device utilities for files, logs, and direct shell access."
+msgstr "Utilitaires de l’appareil pour les fichiers, les journaux et l’accès direct au shell."
+
+msgid "Browse the SD card filesystem and manage folders from the tools workspace."
+msgstr "Parcourez le système de fichiers de la carte SD et gérez les dossiers depuis l’espace de travail des outils."
+
+msgid "Scan for safe macOS transfer artifacts like .DS_Store, ._ sidecars, and __MACOSX folders."
+msgstr "Recherchez les fichiers macOS pouvant être supprimés sans risque, tels que .DS_Store, les fichiers annexes ._ et les dossiers __MACOSX."
+
+msgid "Scan Leaf app logs, download them, and follow output live."
+msgstr "Analysez les journaux de l’application Leaf, téléchargez-les et suivez leur sortie en direct."
+
+msgid "Open a PTY-backed shell in the browser after acknowledging the safety warning."
+msgstr "Ouvrez un shell dans le navigateur, reposant sur un PTY, après avoir pris connaissance de l’avertissement de sécurité."
+
+msgid "Terminal access is disabled on the handheld. Enable it from the device settings screen."
+msgstr "L’accès au terminal est désactivé sur l’appareil portable. Activez-le depuis l’écran des paramètres de l’appareil."
+
+msgid "Enable on handheld"
+msgstr "Activer sur l’appareil"
+
+msgid "Open tool"
+msgstr "Ouvrir l’outil"
+
+msgid "Edit"
+msgstr "Modifier"
+
+msgid "Close editor"
+msgstr "Fermer l’éditeur"
+
+msgid "Edit contents of"
+msgstr "Modifier le contenu de"
+
+msgid "bytes"
+msgstr "octets"
+
+msgid "Extract ZIP"
+msgstr "Extraire le ZIP"
+
+msgid "Close dialog"
+msgstr "Fermer la boîte de dialogue"
+
+msgid "How would you like to extract the contents?"
+msgstr "Comment souhaitez-vous extraire le contenu ?"
+
+msgid "Allow overwriting existing files"
+msgstr "Autoriser le remplacement des fichiers existants"
+
+msgid "Off by default. Existing folders merge automatically, but file and folder type conflicts still block extraction."
+msgstr "Désactivé par défaut. Les dossiers existants sont fusionnés automatiquement, mais les conflits entre types de fichiers et de dossiers empêchent toujours l’extraction."
+
+msgid "Enable overwrite to replace these existing files."
+msgstr "Activez le remplacement pour remplacer ces fichiers existants."
+
+msgid "Checking destination for conflicts..."
+msgstr "Vérification des conflits dans la destination…"
+
+msgid "Extraction stays paused until the preview scan finishes."
+msgstr "L’extraction reste en pause jusqu’à la fin de l’analyse préalable."
+
+msgid "Checking..."
+msgstr "Vérification…"
+
+msgid "Extract"
+msgstr "Extraire"
+
+msgid "Name"
+msgstr "Nom"
+
+msgid "No files found in this directory."
+msgstr "Aucun fichier trouvé dans ce répertoire."
+
+msgid "Nothing found in this folder."
+msgstr "Aucun élément trouvé dans ce dossier."
+
+msgid "Replace Art"
+msgstr "Remplacer l’illustration"
+
+msgid "More actions for"
+msgstr "Autres actions pour"
+
+msgid "Browse folders and choose a destination visually."
+msgstr "Parcourez les dossiers et choisissez visuellement une destination."
+
+msgid "Destination"
+msgstr "Destination"
+
+msgid "Open a folder below, then choose “Move Here”."
+msgstr "Ouvrez un dossier ci-dessous, puis choisissez « Déplacer ici »."
+
+msgid "Loading folders..."
+msgstr "Chargement des dossiers…"
+
+msgid "No folders in this location."
+msgstr "Aucun dossier à cet emplacement."
+
+msgid "Search Results"
+msgstr "Résultats de recherche"
+
+msgid "No matches found."
+msgstr "Aucun résultat trouvé."
+
+msgid "Log Tail"
+msgstr "Fin du journal"
+
+msgid "Waiting for log output..."
+msgstr "En attente de la sortie du journal…"
+
+msgid "Scan Leaf app logs, then tail or download them."
+msgstr "Analysez les journaux de l’application Leaf, puis affichez-les en direct ou téléchargez-les."
+
+msgid "Scanning for log files..."
+msgstr "Recherche des fichiers journaux…"
+
+msgid "No log files found."
+msgstr "Aucun fichier journal trouvé."
+
+msgid "Path"
+msgstr "Chemin"
+
+msgid "Last Updated"
+msgstr "Dernière mise à jour"
+
+msgid "No save states found for this platform."
+msgstr "Aucun état de sauvegarde trouvé pour cette plateforme."
+
+msgid "No preview available"
+msgstr "Aucun aperçu disponible"
+
+msgid "Back to logs"
+msgstr "Retour aux journaux"
+
+msgid "Auto-scroll"
+msgstr "Défilement automatique"
+
+msgid "Clear View"
+msgstr "Effacer l’affichage"
+
+msgid "Rescan"
+msgstr "Relancer l’analyse"
+
+msgid "Scanning..."
+msgstr "Analyse en cours…"
+
+msgid "Download All as Zip"
+msgstr "Tout télécharger au format ZIP"
+
+msgid "Downloading..."
+msgstr "Téléchargement…"
+
+msgid "File"
+msgstr "Fichier"
+
+msgid "Open Tail"
+msgstr "Ouvrir le suivi"
+
+msgid "Clean Now"
+msgstr "Nettoyer maintenant"
+
+msgid "Cleaning..."
+msgstr "Nettoyage…"
+
+msgid "Scanning for macOS dotfiles..."
+msgstr "Recherche des fichiers parasites macOS…"
+
+msgid "No macOS transfer artifacts found."
+msgstr "Aucun résidu de transfert macOS trouvé."
+
+msgid "Close move picker"
+msgstr "Fermer le sélecteur de destination"
+
+msgid "Ready to move into the selected folder."
+msgstr "Prêt à déplacer vers le dossier sélectionné."
+
+msgid "Selected items are already in this folder."
+msgstr "Les éléments sélectionnés se trouvent déjà dans ce dossier."
+
+msgid "selected"
+msgstr "sélectionné"
+
+msgid "No"
+msgstr "Non"
+
+msgid "OK"
+msgstr "OK"
+
+msgid "Could not prepare background mode."
+msgstr "Impossible de préparer le mode arrière-plan."
+
+msgid "Could not start the background server."
+msgstr "Impossible de démarrer le serveur en arrière-plan."
+
+msgid "Could not start background mode. The app will stay in the foreground."
+msgstr "Impossible de démarrer le mode arrière-plan. L’application restera au premier plan."
+
+msgid "Background mode failed and the foreground server could not be restored."
+msgstr "Le mode arrière-plan a échoué et le serveur au premier plan n’a pas pu être rétabli."
+
+msgid "Pairing failed"
+msgstr "Échec de l’association"
+
+msgid "Connection restored, but this browser is no longer trusted. Refresh the PIN or QR code on the device to pair again."
+msgstr "Connexion rétablie, mais ce navigateur n’est plus approuvé. Actualisez le code PIN ou le QR code sur l’appareil pour vous associer à nouveau."
+
+msgid "Connection to the device is unavailable. Open the device app on the handheld to continue."
+msgstr "La connexion à l’appareil est indisponible. Ouvrez l’application sur l’appareil portable pour continuer."
+
+msgid "Search platforms..."
+msgstr "Rechercher des plateformes…"
+
+msgid "Search in current folder"
+msgstr "Rechercher dans le dossier actuel"
+
+msgid "Download and remove grouped save-state bundles for the selected platform."
+msgstr "Téléchargez et supprimez les lots d’états de sauvegarde groupés pour la plateforme sélectionnée."
+
+msgid "Browse, upload, rename, and delete managed content for the selected platform."
+msgstr "Parcourez, envoyez, renommez et supprimez le contenu géré pour la plateforme sélectionnée."
+
+msgid "Browser"
+msgstr "Navigateur"
+
+msgid "Browse the device filesystem and manage folders safely."
+msgstr "Parcourez le système de fichiers de l’appareil et gérez les dossiers en toute sécurité."
+
+msgid "Scan, tail, and download Leaf app logs."
+msgstr "Analysez, suivez et téléchargez les journaux de l’application Leaf."
+
+msgid "Open a PTY-backed shell when it is enabled on the handheld."
+msgstr "Ouvrez un shell reposant sur un PTY lorsqu’il est activé sur l’appareil portable."
+
+msgid "Scan and remove safe macOS transfer artifacts from SD storage."
+msgstr "Analysez et supprimez du stockage SD les fichiers résiduels de transfert macOS pouvant l’être sans risque."
+
+msgid "Shortcuts and maintenance utilities for this device."
+msgstr "Raccourcis et utilitaires de maintenance pour cet appareil."
+
+msgid "Manage content by platform and jump into system-specific workspaces."
+msgstr "Gérez le contenu par plateforme et accédez aux espaces de travail propres à chaque système."
+
+msgid "Loading browser..."
+msgstr "Chargement de l’explorateur…"
+
+msgid "Search results truncated at 200 matches."
+msgstr "Résultats de recherche limités aux 200 premières correspondances."
+
+msgid "Open an SD card source before uploading files."
+msgstr "Ouvrez une source de carte SD avant d’envoyer des fichiers."
+
+msgid "Folder name"
+msgstr "Nom du dossier"
+
+msgid "Rename item"
+msgstr "Renommer l’élément"
+
+msgid "Back to Library"
+msgstr "Retour à la bibliothèque"
+
+msgid "Terminal access was disabled on the handheld."
+msgstr "L’accès au terminal a été désactivé sur l’appareil portable."
+
+msgid "Terminal connection failed."
+msgstr "Échec de la connexion au terminal."
+
+msgid "Terminal session closed."
+msgstr "Session du terminal fermée."
+
+msgid "This opens a real shell on the device. Use it only when you understand the commands you are running."
+msgstr "Cette opération ouvre un véritable shell sur l’appareil. N’utilisez cette fonction que si vous comprenez les commandes que vous exécutez."
+
+msgid "The session starts in the SD card root and uses the device shell through a PTY-backed websocket."
+msgstr "La session démarre à la racine de la carte SD et utilise le shell de l’appareil via un websocket reposant sur un PTY."
+
+msgid "Acknowledge And Connect"
+msgstr "J’accepte et je me connecte"
+
+msgid "Connecting terminal..."
+msgstr "Connexion au terminal…"
+
+msgid "Connected"
+msgstr "Connecté"
+
+msgid "Terminal access is disabled on the handheld. Enable it from the device settings screen first."
+msgstr "L’accès au terminal est désactivé sur l’appareil portable. Activez-le d’abord depuis l’écran des paramètres de l’appareil."
+
+msgid "Cancel Upload"
+msgstr "Annuler l’envoi"
+
+msgid "Action needed"
+msgstr "Action requise"
+
+msgid "Done"
+msgstr "Terminé"
+
+msgid "Notice"
+msgstr "Avis"
+
+msgid "Dismiss"
+msgstr "Ignorer"
+
+msgid "ROMs"
+msgstr "ROM"
+
+msgid "Saves"
+msgstr "Sauvegardes"
+
+msgid "BIOS"
+msgstr "BIOS"
+
+msgid "Overlays"
+msgstr "Superpositions"
+
+msgid "Cheats"
+msgstr "Codes de triche"
+
+msgid "items"
+msgstr "éléments"
+
+msgid "Drop files here to upload"
+msgstr "Déposez les fichiers ici pour les envoyer"
+
+msgid "Reading files…"
+msgstr "Lecture des fichiers…"
+
+msgid "Reading dropped files"
+msgstr "Lecture des fichiers déposés"
+
+msgid "Download Selected"
+msgstr "Télécharger la sélection"
+
+msgid "Creating Zip..."
+msgstr "Création du ZIP…"
+
+msgid "Move Selected"
+msgstr "Déplacer la sélection"
+
+msgid "Delete Selected"
+msgstr "Supprimer la sélection"
+
+msgid "Clear Selection"
+msgstr "Effacer la sélection"
+
+msgid "Bulk download works with file-only selections."
+msgstr "Le téléchargement groupé ne fonctionne qu’avec des sélections composées uniquement de fichiers."
+
+msgid "Move, delete, or download the selected files from this folder."
+msgstr "Déplacez, supprimez ou téléchargez les fichiers sélectionnés dans ce dossier."
+
+msgid "matches"
+msgstr "correspondances"
+
+msgid "Load more"
+msgstr "Charger plus"
+
+msgid "remaining"
+msgstr "restants"
+
+msgid "Size"
+msgstr "Taille"
+
+msgid "Modified"
+msgstr "Modifié"
+
+msgid "Action"
+msgstr "Action"
+
+msgid "Folder"
+msgstr "Dossier"
+
+msgid "Select all visible items"
+msgstr "Sélectionner tous les éléments visibles"
+
+msgid "Go to parent folder"
+msgstr "Accéder au dossier parent"
+
+msgid "Library Browser"
+msgstr "Explorateur de bibliothèque"
+
+msgid "Upload File"
+msgstr "Envoyer un fichier"
+
+msgid "Supported:"
+msgstr "Pris en charge :"
+
+msgid "Exact filename:"
+msgstr "Nom de fichier exact :"
+
+msgid "Exact filenames:"
+msgstr "Noms de fichiers exacts :"
+
+msgid "Use Upload ZIP to extract a supported file from an archive."
+msgstr "Utilisez « Envoyer un ZIP » pour extraire d’une archive un fichier pris en charge."
+
+msgid "These conflicts need a different destination or manual cleanup before extraction can continue."
+msgstr "Ces conflits nécessitent une autre destination ou un nettoyage manuel avant de poursuivre l’extraction."
+
+msgid "Move Here"
+msgstr "Déplacer ici"
+
+msgid "Download or remove grouped save-state bundles for"
+msgstr "Télécharger ou supprimer les lots d’états de sauvegarde groupés pour"
+
+msgid "Showing"
+msgstr "Affichage de"
+
+msgid "save-state bundles. Refresh after deleting listed entries to load the rest."
+msgstr "lots d’états de sauvegarde. Actualisez après la suppression des entrées répertoriées pour charger les autres."
+
+msgid "Upload Folder"
+msgstr "Envoyer un dossier"
+
+msgid "Upload ZIP"
+msgstr "Envoyer un ZIP"
+
+msgid "New Folder"
+msgstr "Nouveau dossier"
+
+msgid "Search Tree"
+msgstr "Rechercher dans l’arborescence"
+
+msgid "Clear Results"
+msgstr "Effacer les résultats"
+
+msgid "Save"
+msgstr "Enregistrer"
+
+msgid "Saving..."
+msgstr "Enregistrement…"
+
+msgid "Loading file contents..."
+msgstr "Chargement du contenu du fichier…"
+
+msgid "Save failed. Please try again."
+msgstr "Échec de l’enregistrement. Veuillez réessayer."
+
+msgid "Extract here"
+msgstr "Extraire ici"
+
+msgid "Extract into folder"
+msgstr "Extraire dans un dossier"
+
+msgid "Preserve full archive path"
+msgstr "Conserver le chemin complet de l’archive"
+
+msgid "Place files directly in the current folder"
+msgstr "Placer les fichiers directement dans le dossier actuel"
+
+msgid "Wrap contents under a new folder named after the archive"
+msgstr "Regrouper le contenu dans un nouveau dossier portant le nom de l’archive"
+
+msgid "Keep top-level folders like Apps/ exactly as stored in the archive"
+msgstr "Conserver les dossiers de premier niveau tels que Apps/ exactement comme dans l’archive"
+
+msgid "Show sample paths"
+msgstr "Afficher des exemples de chemins"
+
+msgid "Hide sample paths"
+msgstr "Masquer les exemples de chemins"
+
+msgid "Bundle Size"
+msgstr "Taille du lot"
+
+msgid "Download Files"
+msgstr "Télécharger les fichiers"
+
+msgid "Delete Paths"
+msgstr "Supprimer les chemins"
+
+msgid "Actions"
+msgstr "Actions"
+
+msgid "Pairing is temporarily locked. Try again shortly."
+msgstr "L’association est temporairement verrouillée. Réessayez dans quelques instants."
+
+msgid "PIN is invalid or already used. Refresh it on the device and try again."
+msgstr "Le code PIN est invalide ou a déjà été utilisé. Actualisez-le sur l’appareil et réessayez."
+
+msgid "QR code expired. Refresh it on the device and try again."
+msgstr "Le QR code a expiré. Actualisez-le sur l’appareil et réessayez."
+
+msgid "QR code is no longer valid. Refresh it on the device and try again."
+msgstr "Le QR code n’est plus valide. Actualisez-le sur l’appareil et réessayez."
+
+msgid "Pairing is unavailable while the app is running in background mode. Reopen it on the handheld to pair or change settings."
+msgstr "L’association est indisponible lorsque l’application fonctionne en mode arrière-plan. Rouvrez-la sur l’appareil portable pour vous associer ou modifier les paramètres."
+
+msgid "Upload was interrupted before the file finished sending."
+msgstr "L’envoi a été interrompu avant la fin du transfert du fichier."
+
+msgid "Upload check was interrupted before it finished."
+msgstr "La vérification de l’envoi a été interrompue avant son achèvement."
+
+msgid "Upload request was malformed."
+msgstr "La requête d’envoi est mal formée."
+
+msgid "Choose at least one file or folder to upload."
+msgstr "Choisissez au moins un fichier ou dossier à envoyer."
+
+msgid "Upload did not finish sending every file."
+msgstr "L’envoi n’a pas transféré tous les fichiers."
+
+msgid "Upload target could not be resolved."
+msgstr "La destination de l’envoi n’a pas pu être déterminée."
+
+msgid "Upload path is invalid."
+msgstr "Le chemin d’envoi n’est pas valide."
+
+msgid "Upload folder could not be prepared."
+msgstr "Impossible de préparer le dossier de destination de l’envoi."
+
+msgid "Upload target path is invalid."
+msgstr "Le chemin de destination de l’envoi n’est pas valide."
+
+msgid "Your SD card is read-only, so nothing new can be saved to it. Check the warning on your device."
+msgstr "Votre carte SD est en lecture seule : aucun nouvel élément ne peut y être enregistré. Consultez l’avertissement sur votre appareil."
+
+msgid "Your SD card is full."
+msgstr "Votre carte SD est pleine."
+
+msgid "Could not load folders."
+msgstr "Impossible de charger les dossiers."
+
+msgid "1 selection will not be scanned as"
+msgstr "1 sélection ne sera pas analysée en tant que"
+
+msgid "1 selection will not be scanned as a"
+msgstr "1 sélection ne sera pas analysée en tant que"
+
+msgid "Accepted exact filename"
+msgstr "Nom de fichier exact accepté"
+
+msgid "Accepted exact filenames"
+msgstr "Noms de fichiers exacts acceptés"
+
+msgid "Added"
+msgstr "Ajouté"
+
+msgid "Artwork must be a PNG or JPEG file."
+msgstr "L’illustration doit être un fichier PNG ou JPEG."
+
+msgid "New artwork was saved, but older artwork for this game could not be removed and may still show."
+msgstr "La nouvelle illustration a été enregistrée, mais les anciennes illustrations de ce jeu n’ont pas pu être supprimées et peuvent encore apparaître."
+
+msgid "Artwork update failed."
+msgstr "Échec de la mise à jour de l’illustration."
+
+msgid "Artwork updated for"
+msgstr "Illustration mise à jour pour"
+
+msgid "Bulk download failed"
+msgstr "Échec du téléchargement groupé"
+
+msgid "Bulk download works with file-only selections. Move and delete still work for folders."
+msgstr "Le téléchargement groupé ne fonctionne qu’avec des sélections composées uniquement de fichiers. Le déplacement et la suppression fonctionnent aussi avec les dossiers."
+
+msgid "Cleanup failed."
+msgstr "Échec du nettoyage."
+
+msgid "Could not load file contents."
+msgstr "Impossible de charger le contenu du fichier."
+
+msgid "Could not load save states."
+msgstr "Impossible de charger les états de sauvegarde."
+
+msgid "Could not scan for macOS dotfiles."
+msgstr "Impossible de rechercher les fichiers parasites macOS."
+
+msgid "Created folder"
+msgstr "Dossier créé"
+
+msgid "Delete failed."
+msgstr "Échec de la suppression."
+
+msgid "Delete macOS transfer artifacts?"
+msgstr "Supprimer les fichiers résiduels de transfert macOS ?"
+
+msgid "Delete the listed macOS transfer artifacts now?"
+msgstr "Supprimer maintenant les fichiers résiduels de transfert macOS répertoriés ?"
+
+msgid "Deleted"
+msgstr "Supprimé"
+
+msgid "Dismiss notice"
+msgstr "Ignorer l’avis"
+
+msgid "Download failed"
+msgstr "Échec du téléchargement"
+
+msgid "Download failed."
+msgstr "Échec du téléchargement."
+
+msgid "Downloaded"
+msgstr "Téléchargé"
+
+msgid "Existing file would be replaced"
+msgstr "Le fichier existant serait remplacé"
+
+msgid "Failed to delete"
+msgstr "Échec de la suppression de"
+
+msgid "Failed to move"
+msgstr "Échec du déplacement de"
+
+msgid "Favorite update failed."
+msgstr "Échec de la mise à jour des favoris."
+
+msgid "File needed but a folder already exists"
+msgstr "Un fichier est nécessaire, mais un dossier existe déjà"
+
+msgid "Files path"
+msgstr "Chemin des fichiers"
+
+msgid "Folder needed but a file already exists"
+msgstr "Un dossier est nécessaire, mais un fichier existe déjà"
+
+msgid "Library path"
+msgstr "Chemin de la bibliothèque"
+
+msgid "Logs lookup failed"
+msgstr "Échec de la recherche des journaux"
+
+msgid "Missing session csrf token."
+msgstr "Jeton CSRF de session manquant."
+
+msgid "Mobile"
+msgstr "Mobile"
+
+msgid "Move destination path"
+msgstr "Chemin de destination du déplacement"
+
+msgid "Moved"
+msgstr "Déplacé"
+
+msgid "Nothing to move."
+msgstr "Rien à déplacer."
+
+msgid "Primary"
+msgstr "Principal"
+
+msgid "Removed"
+msgstr "Supprimé"
+
+msgid "Rename failed."
+msgstr "Échec du renommage."
+
+msgid "Renamed"
+msgstr "Renommé"
+
+msgid "SD Card"
+msgstr "Carte SD"
+
+msgid "Saved"
+msgstr "Enregistré"
+
+msgid "Search current folder"
+msgstr "Rechercher dans le dossier actuel"
+
+msgid "Select"
+msgstr "Sélectionner"
+
+msgid "Terminal access is disabled on the handheld."
+msgstr "L’accès au terminal est désactivé sur l’appareil portable."
+
+msgid "The scan found"
+msgstr "L’analyse a trouvé"
+
+msgid "This system"
+msgstr "Ce système"
+
+msgid "Upload cancelled after"
+msgstr "Envoi annulé après"
+
+msgid "Upload cancelled."
+msgstr "Envoi annulé."
+
+msgid "Upload failed"
+msgstr "Échec de l’envoi"
+
+msgid "Upload format check failed."
+msgstr "Échec de la vérification du format d’envoi."
+
+msgid "Uploaded"
+msgstr "Envoyé"
+
+msgid "Use Upload ZIP to extract a supported file."
+msgstr "Utilisez « Envoyer un ZIP » pour extraire un fichier pris en charge."
+
+msgid "ZIP conflict check timed out."
+msgstr "Le délai de vérification des conflits du ZIP a expiré."
+
+msgid "ZIP contains no uploadable files or folders."
+msgstr "Le ZIP ne contient aucun fichier ni dossier pouvant être envoyé."
+
+msgid "ZIP upload failed."
+msgstr "Échec de l’envoi du ZIP."
+
+msgid "accepts"
+msgstr "accepte"
+
+msgid "because that name is already in use"
+msgstr "car ce nom est déjà utilisé"
+
+msgid "Can't rename"
+msgstr "Impossible de renommer"
+
+msgid "failed"
+msgstr "échec"
+
+msgid "files for"
+msgstr "fichiers pour"
+
+msgid "from favorites"
+msgstr "des favoris"
+
+msgid "game"
+msgstr "jeu"
+
+msgid "games"
+msgstr "jeux"
+
+msgid "log files"
+msgstr "fichiers journaux"
+
+msgid "macOS artifacts"
+msgstr "fichiers résiduels macOS"
+
+msgid "not sorted"
+msgstr "non trié"
+
+msgid "selections will not be scanned as"
+msgstr "sélections ne seront pas analysées en tant que"
+
+msgid "sorted"
+msgstr "trié"
+
+msgid "to"
+msgstr "vers"
+
+msgid "to favorites"
+msgstr "aux favoris"
+
+msgid "total"
+msgstr "au total"
+
+msgid "Blocking type conflicts"
+msgstr "Conflits de types bloquants"
+
+msgid "Choose another extraction layout or include a file format supported by this system."
+msgstr "Choisissez une autre disposition d’extraction ou incluez un format de fichier pris en charge par ce système."
+
+msgid "Replaceable file conflicts"
+msgstr "Conflits de fichiers pouvant être remplacés"
+
+msgid "Some paths need attention before extraction can continue."
+msgstr "Certains chemins nécessitent votre attention avant de poursuivre l’extraction."
+
+msgid "This extraction does not contain a supported game entrypoint."
+msgstr "Cette extraction ne contient aucun point d’entrée de jeu pris en charge."
+
+msgid "This extraction would replace existing files."
+msgstr "Cette extraction remplacerait des fichiers existants."
+
+msgid "Unsupported ROM bundles"
+msgstr "Lots de ROM non pris en charge"
+
+msgid "Central Scrutinizer terminal"
+msgstr "Terminal Central Scrutinizer"
+
+msgid "Upload blocked because {path} already exists."
+msgstr "Envoi bloqué, car {path} existe déjà."
+
+msgid "Upload blocked because {path} conflicts with an existing file or folder."
+msgstr "Envoi bloqué, car {path} entre en conflit avec un fichier ou dossier existant."
+
+msgid "the destination"
+msgstr "la destination"
+
+msgid "Could not download {name}"
+msgstr "Impossible de télécharger {name}"
+
+msgid "Downloading {current}/{total}: {path}"
+msgstr "Téléchargement de {current}/{total} : {path}"
+
+msgid "Creating zip..."
+msgstr "Création du ZIP…"
+
+msgid "Current path"
+msgstr "Chemin actuel"
+
+msgid "Root"
+msgstr "Racine"
+
+msgid "ZIP {label} is too large to inspect safely."
+msgstr "Le ZIP {label} est trop volumineux pour être inspecté en toute sécurité."
+
+msgid "Disconnect failed"
+msgstr "Échec de la déconnexion"
+
+msgid "Malformed platforms stream"
+msgstr "Flux des plateformes mal formé"
+
+msgid "Platforms lookup failed"
+msgstr "Échec de la recherche des plateformes"
+
+msgid "Platforms stream ended before completion"
+msgstr "Le flux des plateformes s’est terminé avant la fin"
+
+msgid "Favorite update failed"
+msgstr "Échec de la mise à jour des favoris"
+
+msgid "Library rescan failed"
+msgstr "Échec de la nouvelle analyse de la bibliothèque"
+
+msgid "That name is already in use in this folder."
+msgstr "Ce nom est déjà utilisé dans ce dossier."
+
+msgid "The item you tried to rename no longer exists."
+msgstr "L’élément que vous avez essayé de renommer n’existe plus."
+
+msgid "Rename failed"
+msgstr "Échec du renommage"
+
+msgid "Delete failed"
+msgstr "Échec de la suppression"
+
+msgid "Read failed"
+msgstr "Échec de la lecture"
+
+msgid "Write failed"
+msgstr "Échec de l’écriture"
+
+msgid "Create folder failed"
+msgstr "Échec de la création du dossier"
+
+msgid "Could not tail log"
+msgstr "Impossible de suivre le journal"
+
+msgid "ZIP contains too many entries ({count}). Limit is {limit}."
+msgstr "Le ZIP contient trop d’entrées ({count}). La limite est de {limit}."
+
+msgid "ZIP expands to too much data ({size}). Limit is {limit}."
+msgstr "Le ZIP contient trop de données après décompression ({size}). La limite est de {limit}."
+
+msgid "ZIP file could not be read."
+msgstr "Impossible de lire le fichier ZIP."
+
+msgid "ZIP central directory could not be read."
+msgstr "Impossible de lire le répertoire central du ZIP."
+
+msgid "ZIP entry size could not be read."
+msgstr "Impossible de lire la taille de l’entrée ZIP."
+
+msgid "Couldn't load this image."
+msgstr "Impossible de charger cette image."
+
+msgid "Previous image"
+msgstr "Image précédente"
+
+msgid "Next image"
+msgstr "Image suivante"
+
+msgid "Game Info"
+msgstr "Informations du jeu"
+
+msgid "Titles and descriptions"
+msgstr "Titres et descriptions"
+
+msgid "Edit game info"
+msgstr "Modifier les informations du jeu"
+
+msgid "Edited"
+msgstr "Modifié"
+
+msgid "Title"
+msgstr "Titre"
+
+msgid "Description"
+msgstr "Description"
+
+msgid "Reset title"
+msgstr "Réinitialiser le titre"
+
+msgid "Reset description"
+msgstr "Réinitialiser la description"
+
+msgid "This title is too long."
+msgstr "Ce titre est trop long."
+
+msgid "Editing descriptions needs a newer version of Leaf."
+msgstr "La modification des descriptions nécessite une version plus récente de Leaf."
+
+msgid "Change the title and description the handheld shows for a game. Your files aren't renamed, so saves keep working."
+msgstr "Modifiez le titre et la description affichés par l’appareil portable pour un jeu. Les fichiers ne sont pas renommés, les sauvegardes continueront donc de fonctionner."
+
+msgid "Back to {name}"
+msgstr "Retour à {name}"
+
+msgid "Loading games..."
+msgstr "Chargement des jeux…"
+
+msgid "Search games"
+msgstr "Rechercher des jeux"
+
+msgid "Search games..."
+msgstr "Rechercher des jeux…"
+
+msgid "No games found."
+msgstr "Aucun jeu trouvé."
+
+msgid "Second card"
+msgstr "Deuxième carte"
+
+msgid "Show more ({count} left)"
+msgstr "Afficher plus ({count} restants)"
+
+msgid "Could not load this system's games."
+msgstr "Impossible de charger les jeux de ce système."
+
+msgid "Could not load this game's description."
+msgstr "Impossible de charger la description de ce jeu."
+
+msgid "Could not save your changes."
+msgstr "Impossible d’enregistrer vos modifications."
+
+msgid "This version of Leaf can't edit game info yet, or its library isn't ready."
+msgstr "Cette version de Leaf ne permet pas encore de modifier les informations du jeu, ou sa bibliothèque n’est pas prête."
+
+msgid "Leaf is scanning the library. Try again when the scan finishes."
+msgstr "Leaf analyse la bibliothèque. Réessayez lorsque l’analyse sera terminée."
+
+msgid "This game changed somewhere else, such as on the handheld. Your text is still here: save again to replace that change."
+msgstr "Ce jeu a été modifié ailleurs, par exemple sur l’appareil portable. Votre texte est toujours présent : enregistrez à nouveau pour remplacer cette modification."
+
+msgid "That game isn't available any more. The second card may have been swapped."
+msgstr "Ce jeu n’est plus disponible. La deuxième carte a peut-être été remplacée."
+
+msgid "Saved."
+msgstr "Enregistré."
+
+msgid "Saved. The handheld will show this after its next library refresh."
+msgstr "Enregistré. L’appareil portable affichera ce contenu après la prochaine actualisation de sa bibliothèque."
+
+msgid "Review changes"
+msgstr "Vérifier les modifications"
+
+msgid "Changes: {count}. Untick any you don't want."
+msgstr "Modifications : {count}. Décochez celles que vous ne souhaitez pas conserver."
+
+msgid "Titles shared by more than one game afterwards: {count}"
+msgstr "Titres qui seront partagés par plusieurs jeux après modification : {count}"
+
+msgid "Rows left out: {count}"
+msgstr "Lignes ignorées : {count}"
+
+msgid "No game with this file"
+msgstr "Aucun jeu avec ce fichier"
+
+msgid "From a different second card"
+msgstr "Depuis une autre deuxième carte"
+
+msgid "Too long"
+msgstr "Trop long"
+
+msgid "Would leave the title empty"
+msgstr "Le titre deviendrait vide"
+
+msgid "Listed more than once"
+msgstr "Répertorié plusieurs fois"
+
+msgid "This version of Leaf can't show its description"
+msgstr "Cette version de Leaf ne peut pas afficher sa description"
+
+msgid "Nothing would change."
+msgstr "Aucune modification ne serait effectuée."
+
+msgid "(empty)"
+msgstr "(vide)"
+
+msgid "Include {name}"
+msgstr "Inclure {name}"
+
+msgid "Apply changes ({count})"
+msgstr "Appliquer les modifications ({count})"
+
+msgid "That regular expression isn't valid."
+msgstr "Cette expression régulière n’est pas valide."
+
+msgid "Nothing was saved, because the undo copy couldn't be written to the SD card."
+msgstr "Aucun élément n’a été enregistré, car la copie de sauvegarde avant annulation n’a pas pu être écrite sur la carte SD."
+
+msgid "Changes saved: {count}."
+msgstr "Modifications enregistrées : {count}."
+
+msgid "The handheld will show them after its next library refresh."
+msgstr "L’appareil portable les affichera après la prochaine actualisation de sa bibliothèque."
+
+msgid "These changes can't be undone, because the undo copy couldn't be kept."
+msgstr "Ces modifications ne peuvent pas être annulées, car la copie de sauvegarde n’a pas pu être conservée."
+
+msgid "Nothing was saved, because some of these games changed since the preview. Please try again."
+msgstr "Aucun élément n’a été enregistré, car certains de ces jeux ont été modifiés depuis l’aperçu. Veuillez réessayer."
+
+msgid "Could not export this system's games."
+msgstr "Impossible d’exporter les jeux de ce système."
+
+msgid "That file needs source and rom_relpath columns, and a title or description column."
+msgstr "Ce fichier doit contenir les colonnes source et rom_relpath, ainsi qu’une colonne title ou description."
+
+msgid "Could not read that file."
+msgstr "Impossible de lire ce fichier."
+
+msgid "Changes undone: {count}."
+msgstr "Modifications annulées : {count}."
+
+msgid "Left alone because they changed since or their card is out ({count}): {names}"
+msgstr "Laissés inchangés, car ces éléments ont été modifiés depuis ou leur carte est absente ({count}) : {names}"
+
+msgid "Find and replace"
+msgstr "Rechercher et remplacer"
+
+msgid "Strip region and version tags"
+msgstr "Supprimer les balises de région et de version"
+
+msgid "Export CSV"
+msgstr "Exporter au format CSV"
+
+msgid "Import CSV"
+msgstr "Importer un CSV"
+
+msgid "CSV file to import"
+msgstr "Fichier CSV à importer"
+
+msgid "Undo last bulk change ({count})"
+msgstr "Annuler la dernière modification groupée ({count})"
+
+msgid "Find and replace and tag stripping act on the games shown below ({count}). Use the search to narrow them."
+msgstr "La recherche-remplacement et la suppression des balises s’appliquent aux jeux affichés ci-dessous ({count}). Utilisez la recherche pour affiner la sélection."
+
+msgid "Find"
+msgstr "Rechercher"
+
+msgid "Replace with"
+msgstr "Remplacer par"
+
+msgid "Regular expression"
+msgstr "Expression régulière"
+
+msgid "Match case"
+msgstr "Respecter la casse"
+
+msgid "Preview changes"
+msgstr "Aperçu des modifications"
+
+msgid "The handheld shows descriptions in the Grid home layout. Line breaks show as spaces there, and rescraping keeps your description."
+msgstr "L’appareil portable affiche les descriptions dans la disposition d’accueil en grille. Les sauts de ligne y sont affichés comme des espaces, et une nouvelle extraction des métadonnées conserve votre description."
+
+msgid "Order"
+msgstr "Ordre"
+
+msgid "Pinned"
+msgstr "Épinglé"
+
+msgid "Pin"
+msgstr "Épingler"
+
+msgid "Unpin"
+msgstr "Désépingler"
+
+msgid "Up one folder"
+msgstr "Remonter d’un dossier"
+
+msgid "Save order"
+msgstr "Enregistrer l’ordre"
+
+msgid "Discard changes"
+msgstr "Abandonner les modifications"
+
+msgid "Order saved."
+msgstr "Ordre enregistré."
+
+msgid "Order saved. The handheld will show it after its next library refresh."
+msgstr "Ordre enregistré. L’appareil portable l’affichera après la prochaine actualisation de sa bibliothèque."
+
+msgid "Could not load this system's order."
+msgstr "Impossible de charger l’ordre de ce système."
+
+msgid "Nothing was saved, because this list changed somewhere else. It's been reloaded, so please try again."
+msgstr "Aucun élément n’a été enregistré, car cette liste a été modifiée ailleurs. Elle a été rechargée ; veuillez réessayer."
+
+msgid "Pinned rows come first on the handheld, in this order. Everything else stays sorted."
+msgstr "Les lignes épinglées apparaissent en premier sur l’appareil portable, dans cet ordre. Tous les autres éléments restent triés."
+
+msgid "A game pinned inside a folder also rises if you turn Show Folders off."
+msgstr "Un jeu épinglé dans un dossier remonte également dans la liste si vous désactivez l’option Afficher les dossiers."
+
+msgid "Show Folders is off on the handheld, so this is one flat list."
+msgstr "L’option Afficher les dossiers est désactivée sur l’appareil portable : il s’agit donc d’une liste unique."
+
+msgid "Nothing pinned here. Pin a row below to move it to the top."
+msgstr "Aucun élément n’est épinglé ici. Épinglez une ligne ci-dessous pour la déplacer en haut de la liste."
+
+msgid "Save or discard before opening another folder."
+msgstr "Enregistrez ou abandonnez les modifications avant d’ouvrir un autre dossier."
+
+msgid "Search this list"
+msgstr "Rechercher dans cette liste"
+
+msgid "Search this list..."
+msgstr "Rechercher dans cette liste…"
+
+msgid "No other rows here."
+msgstr "Aucune autre ligne ici."
+
+msgid "Move {name} up"
+msgstr "Déplacer {name} vers le haut"
+
+msgid "Move {name} down"
+msgstr "Déplacer {name} vers le bas"
+
+msgid "Unpin {name}"
+msgstr "Désépingler {name}"
+
+msgid "Open {name}"
+msgstr "Ouvrir {name}"
+
+msgid "Pin {name}"
+msgstr "Épingler {name}"

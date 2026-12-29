@@ -1,0 +1,470 @@
+# CentralScrutinizer fr_FR
+Central Scrutinizer	Central Scrutinizer
+Enabling this will temporarily change the launcher's screen timeout setting while Central Scrutinizer runs in background mode. The previous timeout is restored when background mode ends.	Activer cette option modifiera temporairement le délai d’extinction de l’écran du lanceur pendant que Central Scrutinizer fonctionne en arrière-plan. Le délai précédent sera rétabli à la fin du mode arrière-plan.
+Trusted clients are remembered. Pairing codes refresh after each use. Press Y to add another client.	Les clients approuvés sont mémorisés. Les codes d’association sont renouvelés après chaque utilisation. Appuyez sur Y pour ajouter un autre client.
+Open the URL in a browser or press Y for QR pairing. Pairing codes are single-use and refresh automatically.	Ouvrez l’URL dans un navigateur ou appuyez sur Y pour l'association par QR code. Les codes d’association ne sont utilisables qu’une fois et sont renouvelés automatiquement.
+Could not save setting.	Impossible d’enregistrer le paramètre.
+Could not save the terminal setting.	Impossible d’enregistrer le paramètre du terminal.
+Could not save the background keep-awake setting.	Impossible d’enregistrer le paramètre de maintien en éveil en arrière-plan.
+The QR code is too large to render on this screen.	Le QR code est trop grand pour être affiché sur cet écran.
+Could not generate a pairing QR code.	Impossible de générer un QR code d’association.
+Run in Background requires at least one trusted browser.	Le mode Exécution en arrière-plan nécessite au moins un navigateur approuvé.
+This screen refreshes automatically after a client pairs. Press Y to generate a new QR code for another trusted client.	Cet écran s’actualise automatiquement lorsqu’un client s’associe. Appuyez sur Y pour générer un nouveau QR code destiné à un autre client approuvé.
+Open the URL in a browser and enter the PIN once, or press Y for a QR code. PINs and QR links are single-use.	Ouvrez l’URL dans un navigateur et saisissez le code PIN une seule fois, ou appuyez sur Y pour obtenir un QR code. Les codes PIN et les liens QR ne sont utilisables qu’une fois.
+Trusted browsers stay connected in background mode.\n\nNew pairing is disabled until you reopen the app. Reopening it stops background mode and brings back pairing and settings. Active terminal sessions may need to reconnect.	Les navigateurs approuvés restent connectés en mode arrière-plan.\n\nToute nouvelle association est désactivée jusqu’à ce que vous rouvriez l’application. La réouverture de l’application arrête le mode arrière-plan et rétablit l’association et les paramètres. Les sessions de terminal actives peuvent devoir se reconnecter.
+Server	Serveur
+QR	QR
+Pairing	Association
+Settings	Paramètres
+Exit	Quitter
+Retry	Réessayer
+Back	Retour
+Refresh	Actualiser
+Choose	Choisir
+Cancel	Annuler
+Enable	Activer
+Run	Exécuter
+Disabled	Désactivé
+Enabled	Activé
+Terminal	Terminal
+Keep Awake in Background	Maintenir éveillé en arrière-plan
+Revoke Trusted Browsers	Révoquer les navigateurs approuvés
+Run in Background	Exécuter en arrière-plan
+Pair by QR	Associer par QR code
+Connect Wi-Fi from the launcher first.	Connectez d’abord le Wi-Fi depuis le lanceur.
+Valid for %d minutes or until it is used.	Valide pendant %d minutes ou jusqu’à son utilisation.
+URL	URL
+Code	Code
+Trusted Clients	Clients approuvés
+Status	État
+Loading...	Chargement…
+Search	Rechercher
+Save States	États de sauvegarde
+Loading save states...	Chargement des états de sauvegarde…
+File Browser	Explorateur de fichiers
+Log Viewer	Visionneuse de journaux
+Mac Dot Cleanup	Nettoyage des fichiers parasites Mac
+Scan SD storage for safe macOS transfer artifacts including `.DS_Store`, AppleDouble `._*` sidecars, Spotlight or Finder metadata folders, and `__MACOSX` directories. Matches inside `__MACOSX` are removed along with the folder.	Analysez le stockage SD à la recherche de fichiers macOS pouvant être supprimés sans risque, notamment `.DS_Store`, les fichiers AppleDouble `._*`, les dossiers de métadonnées Spotlight ou Finder et les répertoires `__MACOSX`. Les éléments trouvés dans `__MACOSX` sont supprimés avec ce dossier.
+macOS transfer artifacts. Clean Now only removes the listed items; refresh after cleanup to scan for the rest.	Éléments résiduels de transfert macOS. « Nettoyer maintenant » supprime uniquement les éléments répertoriés ; actualisez après le nettoyage pour rechercher les autres.
+Tools	Outils
+Upload	Envoyer
+Download	Télécharger
+Delete	Supprimer
+Rename	Renommer
+Move	Déplacer
+Preview	Aperçu
+Close	Fermer
+Open	Ouvrir
+Select all	Tout sélectionner
+Select none	Ne rien sélectionner
+Yes	Oui
+The Central Scrutinizer	The Central Scrutinizer
+Device Library Workspace	Espace de travail de la bibliothèque de l’appareil
+Library	Bibliothèque
+Disconnect	Déconnecter
+No active transfers	Aucun transfert actif
+Please enter the PIN shown on the device.	Veuillez saisir le code PIN affiché sur l’appareil.
+Background mode is active on the handheld.	Le mode arrière-plan est actif sur l’appareil portable.
+Pairing code	Code d’association
+Pairing...	Association…
+Pair Browser	Associer le navigateur
+Reopen the app on the handheld to pair a browser or change device settings.	Rouvrez l’application sur l’appareil portable pour associer un navigateur ou modifier les paramètres de l’appareil.
+Connection lost	Connexion perdue
+The handheld app is unavailable.	L’application de l’appareil est indisponible.
+Work is paused until the device app reconnects. This page keeps retrying automatically every 2 seconds.	Les opérations sont suspendues jusqu’à ce que l’application de l’appareil se reconnecte. Cette page réessaie automatiquement toutes les 2 secondes.
+Keep this tab open. Your current workspace will resume in place as soon as the connection returns.	Gardez cet onglet ouvert. Votre espace de travail actuel reprendra au même endroit dès que la connexion sera rétablie.
+and	et
+file	fichier
+files	fichiers
+folder	dossier
+folders	dossiers
+item	élément
+Uploading	Envoi en cours
+Moving	Déplacement en cours
+Deleting	Suppression en cours
+of	sur
+more	de plus
+Platforms	Plateformes
+Browse library content by platform family.	Parcourez le contenu de la bibliothèque par famille de plateformes.
+Show empty consoles	Afficher les consoles vides
+visible systems	systèmes visibles
+Platform catalog unavailable:	Catalogue des plateformes indisponible :
+Loading platforms...	Chargement des plateformes…
+Loading more platforms...	Chargement d’autres plateformes…
+Workspace	Espace de travail
+Device utilities for files, logs, and direct shell access.	Utilitaires de l’appareil pour les fichiers, les journaux et l’accès direct au shell.
+Browse the SD card filesystem and manage folders from the tools workspace.	Parcourez le système de fichiers de la carte SD et gérez les dossiers depuis l’espace de travail des outils.
+Scan for safe macOS transfer artifacts like .DS_Store, ._ sidecars, and __MACOSX folders.	Recherchez les fichiers macOS pouvant être supprimés sans risque, tels que .DS_Store, les fichiers annexes ._ et les dossiers __MACOSX.
+Scan Leaf app logs, download them, and follow output live.	Analysez les journaux de l’application Leaf, téléchargez-les et suivez leur sortie en direct.
+Open a PTY-backed shell in the browser after acknowledging the safety warning.	Ouvrez un shell dans le navigateur, reposant sur un PTY, après avoir pris connaissance de l’avertissement de sécurité.
+Terminal access is disabled on the handheld. Enable it from the device settings screen.	L’accès au terminal est désactivé sur l’appareil portable. Activez-le depuis l’écran des paramètres de l’appareil.
+Enable on handheld	Activer sur l’appareil
+Open tool	Ouvrir l’outil
+Edit	Modifier
+Close editor	Fermer l’éditeur
+Edit contents of	Modifier le contenu de
+bytes	octets
+Extract ZIP	Extraire le ZIP
+Close dialog	Fermer la boîte de dialogue
+How would you like to extract the contents?	Comment souhaitez-vous extraire le contenu ?
+Allow overwriting existing files	Autoriser le remplacement des fichiers existants
+Off by default. Existing folders merge automatically, but file and folder type conflicts still block extraction.	Désactivé par défaut. Les dossiers existants sont fusionnés automatiquement, mais les conflits entre types de fichiers et de dossiers empêchent toujours l’extraction.
+Enable overwrite to replace these existing files.	Activez le remplacement pour remplacer ces fichiers existants.
+Checking destination for conflicts...	Vérification des conflits dans la destination…
+Extraction stays paused until the preview scan finishes.	L’extraction reste en pause jusqu’à la fin de l’analyse préalable.
+Checking...	Vérification…
+Extract	Extraire
+Name	Nom
+No files found in this directory.	Aucun fichier trouvé dans ce répertoire.
+Nothing found in this folder.	Aucun élément trouvé dans ce dossier.
+Replace Art	Remplacer l’illustration
+More actions for	Autres actions pour
+Browse folders and choose a destination visually.	Parcourez les dossiers et choisissez visuellement une destination.
+Destination	Destination
+Open a folder below, then choose “Move Here”.	Ouvrez un dossier ci-dessous, puis choisissez « Déplacer ici ».
+Loading folders...	Chargement des dossiers…
+No folders in this location.	Aucun dossier à cet emplacement.
+Search Results	Résultats de recherche
+No matches found.	Aucun résultat trouvé.
+Log Tail	Fin du journal
+Waiting for log output...	En attente de la sortie du journal…
+Scan Leaf app logs, then tail or download them.	Analysez les journaux de l’application Leaf, puis affichez-les en direct ou téléchargez-les.
+Scanning for log files...	Recherche des fichiers journaux…
+No log files found.	Aucun fichier journal trouvé.
+Path	Chemin
+Last Updated	Dernière mise à jour
+No save states found for this platform.	Aucun état de sauvegarde trouvé pour cette plateforme.
+No preview available	Aucun aperçu disponible
+Back to logs	Retour aux journaux
+Auto-scroll	Défilement automatique
+Clear View	Effacer l’affichage
+Rescan	Relancer l’analyse
+Scanning...	Analyse en cours…
+Download All as Zip	Tout télécharger au format ZIP
+Downloading...	Téléchargement…
+File	Fichier
+Open Tail	Ouvrir le suivi
+Clean Now	Nettoyer maintenant
+Cleaning...	Nettoyage…
+Scanning for macOS dotfiles...	Recherche des fichiers parasites macOS…
+No macOS transfer artifacts found.	Aucun résidu de transfert macOS trouvé.
+Close move picker	Fermer le sélecteur de destination
+Ready to move into the selected folder.	Prêt à déplacer vers le dossier sélectionné.
+Selected items are already in this folder.	Les éléments sélectionnés se trouvent déjà dans ce dossier.
+selected	sélectionné
+No	Non
+OK	OK
+Could not prepare background mode.	Impossible de préparer le mode arrière-plan.
+Could not start the background server.	Impossible de démarrer le serveur en arrière-plan.
+Could not start background mode. The app will stay in the foreground.	Impossible de démarrer le mode arrière-plan. L’application restera au premier plan.
+Background mode failed and the foreground server could not be restored.	Le mode arrière-plan a échoué et le serveur au premier plan n’a pas pu être rétabli.
+Pairing failed	Échec de l’association
+Connection restored, but this browser is no longer trusted. Refresh the PIN or QR code on the device to pair again.	Connexion rétablie, mais ce navigateur n’est plus approuvé. Actualisez le code PIN ou le QR code sur l’appareil pour vous associer à nouveau.
+Connection to the device is unavailable. Open the device app on the handheld to continue.	La connexion à l’appareil est indisponible. Ouvrez l’application sur l’appareil portable pour continuer.
+Search platforms...	Rechercher des plateformes…
+Search in current folder	Rechercher dans le dossier actuel
+Download and remove grouped save-state bundles for the selected platform.	Téléchargez et supprimez les lots d’états de sauvegarde groupés pour la plateforme sélectionnée.
+Browse, upload, rename, and delete managed content for the selected platform.	Parcourez, envoyez, renommez et supprimez le contenu géré pour la plateforme sélectionnée.
+Browser	Navigateur
+Browse the device filesystem and manage folders safely.	Parcourez le système de fichiers de l’appareil et gérez les dossiers en toute sécurité.
+Scan, tail, and download Leaf app logs.	Analysez, suivez et téléchargez les journaux de l’application Leaf.
+Open a PTY-backed shell when it is enabled on the handheld.	Ouvrez un shell reposant sur un PTY lorsqu’il est activé sur l’appareil portable.
+Scan and remove safe macOS transfer artifacts from SD storage.	Analysez et supprimez du stockage SD les fichiers résiduels de transfert macOS pouvant l’être sans risque.
+Shortcuts and maintenance utilities for this device.	Raccourcis et utilitaires de maintenance pour cet appareil.
+Manage content by platform and jump into system-specific workspaces.	Gérez le contenu par plateforme et accédez aux espaces de travail propres à chaque système.
+Loading browser...	Chargement de l’explorateur…
+Search results truncated at 200 matches.	Résultats de recherche limités aux 200 premières correspondances.
+Open an SD card source before uploading files.	Ouvrez une source de carte SD avant d’envoyer des fichiers.
+Folder name	Nom du dossier
+Rename item	Renommer l’élément
+Back to Library	Retour à la bibliothèque
+Terminal access was disabled on the handheld.	L’accès au terminal a été désactivé sur l’appareil portable.
+Terminal connection failed.	Échec de la connexion au terminal.
+Terminal session closed.	Session du terminal fermée.
+This opens a real shell on the device. Use it only when you understand the commands you are running.	Cette opération ouvre un véritable shell sur l’appareil. N’utilisez cette fonction que si vous comprenez les commandes que vous exécutez.
+The session starts in the SD card root and uses the device shell through a PTY-backed websocket.	La session démarre à la racine de la carte SD et utilise le shell de l’appareil via un websocket reposant sur un PTY.
+Acknowledge And Connect	J’accepte et je me connecte
+Connecting terminal...	Connexion au terminal…
+Connected	Connecté
+Terminal access is disabled on the handheld. Enable it from the device settings screen first.	L’accès au terminal est désactivé sur l’appareil portable. Activez-le d’abord depuis l’écran des paramètres de l’appareil.
+Cancel Upload	Annuler l’envoi
+Action needed	Action requise
+Done	Terminé
+Notice	Avis
+Dismiss	Ignorer
+ROMs	ROM
+Saves	Sauvegardes
+BIOS	BIOS
+Overlays	Superpositions
+Cheats	Codes de triche
+items	éléments
+Drop files here to upload	Déposez les fichiers ici pour les envoyer
+Reading files…	Lecture des fichiers…
+Reading dropped files	Lecture des fichiers déposés
+Download Selected	Télécharger la sélection
+Creating Zip...	Création du ZIP…
+Move Selected	Déplacer la sélection
+Delete Selected	Supprimer la sélection
+Clear Selection	Effacer la sélection
+Bulk download works with file-only selections.	Le téléchargement groupé ne fonctionne qu’avec des sélections composées uniquement de fichiers.
+Move, delete, or download the selected files from this folder.	Déplacez, supprimez ou téléchargez les fichiers sélectionnés dans ce dossier.
+matches	correspondances
+Load more	Charger plus
+remaining	restants
+Size	Taille
+Modified	Modifié
+Action	Action
+Folder	Dossier
+Select all visible items	Sélectionner tous les éléments visibles
+Go to parent folder	Accéder au dossier parent
+Library Browser	Explorateur de bibliothèque
+Upload File	Envoyer un fichier
+Supported:	Pris en charge :
+Exact filename:	Nom de fichier exact :
+Exact filenames:	Noms de fichiers exacts :
+Use Upload ZIP to extract a supported file from an archive.	Utilisez « Envoyer un ZIP » pour extraire d’une archive un fichier pris en charge.
+These conflicts need a different destination or manual cleanup before extraction can continue.	Ces conflits nécessitent une autre destination ou un nettoyage manuel avant de poursuivre l’extraction.
+Move Here	Déplacer ici
+Download or remove grouped save-state bundles for	Télécharger ou supprimer les lots d’états de sauvegarde groupés pour
+Showing	Affichage de
+save-state bundles. Refresh after deleting listed entries to load the rest.	lots d’états de sauvegarde. Actualisez après la suppression des entrées répertoriées pour charger les autres.
+Upload Folder	Envoyer un dossier
+Upload ZIP	Envoyer un ZIP
+New Folder	Nouveau dossier
+Search Tree	Rechercher dans l’arborescence
+Clear Results	Effacer les résultats
+Save	Enregistrer
+Saving...	Enregistrement…
+Loading file contents...	Chargement du contenu du fichier…
+Save failed. Please try again.	Échec de l’enregistrement. Veuillez réessayer.
+Extract here	Extraire ici
+Extract into folder	Extraire dans un dossier
+Preserve full archive path	Conserver le chemin complet de l’archive
+Place files directly in the current folder	Placer les fichiers directement dans le dossier actuel
+Wrap contents under a new folder named after the archive	Regrouper le contenu dans un nouveau dossier portant le nom de l’archive
+Keep top-level folders like Apps/ exactly as stored in the archive	Conserver les dossiers de premier niveau tels que Apps/ exactement comme dans l’archive
+Show sample paths	Afficher des exemples de chemins
+Hide sample paths	Masquer les exemples de chemins
+Bundle Size	Taille du lot
+Download Files	Télécharger les fichiers
+Delete Paths	Supprimer les chemins
+Actions	Actions
+Pairing is temporarily locked. Try again shortly.	L’association est temporairement verrouillée. Réessayez dans quelques instants.
+PIN is invalid or already used. Refresh it on the device and try again.	Le code PIN est invalide ou a déjà été utilisé. Actualisez-le sur l’appareil et réessayez.
+QR code expired. Refresh it on the device and try again.	Le QR code a expiré. Actualisez-le sur l’appareil et réessayez.
+QR code is no longer valid. Refresh it on the device and try again.	Le QR code n’est plus valide. Actualisez-le sur l’appareil et réessayez.
+Pairing is unavailable while the app is running in background mode. Reopen it on the handheld to pair or change settings.	L’association est indisponible lorsque l’application fonctionne en mode arrière-plan. Rouvrez-la sur l’appareil portable pour vous associer ou modifier les paramètres.
+Upload was interrupted before the file finished sending.	L’envoi a été interrompu avant la fin du transfert du fichier.
+Upload check was interrupted before it finished.	La vérification de l’envoi a été interrompue avant son achèvement.
+Upload request was malformed.	La requête d’envoi est mal formée.
+Choose at least one file or folder to upload.	Choisissez au moins un fichier ou dossier à envoyer.
+Upload did not finish sending every file.	L’envoi n’a pas transféré tous les fichiers.
+Upload target could not be resolved.	La destination de l’envoi n’a pas pu être déterminée.
+Upload path is invalid.	Le chemin d’envoi n’est pas valide.
+Upload folder could not be prepared.	Impossible de préparer le dossier de destination de l’envoi.
+Upload target path is invalid.	Le chemin de destination de l’envoi n’est pas valide.
+Your SD card is read-only, so nothing new can be saved to it. Check the warning on your device.	Votre carte SD est en lecture seule : aucun nouvel élément ne peut y être enregistré. Consultez l’avertissement sur votre appareil.
+Your SD card is full.	Votre carte SD est pleine.
+Could not load folders.	Impossible de charger les dossiers.
+1 selection will not be scanned as	1 sélection ne sera pas analysée en tant que
+1 selection will not be scanned as a	1 sélection ne sera pas analysée en tant que
+Accepted exact filename	Nom de fichier exact accepté
+Accepted exact filenames	Noms de fichiers exacts acceptés
+Added	Ajouté
+Artwork must be a PNG or JPEG file.	L’illustration doit être un fichier PNG ou JPEG.
+New artwork was saved, but older artwork for this game could not be removed and may still show.	La nouvelle illustration a été enregistrée, mais les anciennes illustrations de ce jeu n’ont pas pu être supprimées et peuvent encore apparaître.
+Artwork update failed.	Échec de la mise à jour de l’illustration.
+Artwork updated for	Illustration mise à jour pour
+Bulk download failed	Échec du téléchargement groupé
+Bulk download works with file-only selections. Move and delete still work for folders.	Le téléchargement groupé ne fonctionne qu’avec des sélections composées uniquement de fichiers. Le déplacement et la suppression fonctionnent aussi avec les dossiers.
+Cleanup failed.	Échec du nettoyage.
+Could not load file contents.	Impossible de charger le contenu du fichier.
+Could not load save states.	Impossible de charger les états de sauvegarde.
+Could not scan for macOS dotfiles.	Impossible de rechercher les fichiers parasites macOS.
+Created folder	Dossier créé
+Delete failed.	Échec de la suppression.
+Delete macOS transfer artifacts?	Supprimer les fichiers résiduels de transfert macOS ?
+Delete the listed macOS transfer artifacts now?	Supprimer maintenant les fichiers résiduels de transfert macOS répertoriés ?
+Deleted	Supprimé
+Dismiss notice	Ignorer l’avis
+Download failed	Échec du téléchargement
+Download failed.	Échec du téléchargement.
+Downloaded	Téléchargé
+Existing file would be replaced	Le fichier existant serait remplacé
+Failed to delete	Échec de la suppression de
+Failed to move	Échec du déplacement de
+Favorite update failed.	Échec de la mise à jour des favoris.
+File needed but a folder already exists	Un fichier est nécessaire, mais un dossier existe déjà
+Files path	Chemin des fichiers
+Folder needed but a file already exists	Un dossier est nécessaire, mais un fichier existe déjà
+Library path	Chemin de la bibliothèque
+Logs lookup failed	Échec de la recherche des journaux
+Missing session csrf token.	Jeton CSRF de session manquant.
+Mobile	Mobile
+Move destination path	Chemin de destination du déplacement
+Moved	Déplacé
+Nothing to move.	Rien à déplacer.
+Primary	Principal
+Removed	Supprimé
+Rename failed.	Échec du renommage.
+Renamed	Renommé
+SD Card	Carte SD
+Saved	Enregistré
+Search current folder	Rechercher dans le dossier actuel
+Select	Sélectionner
+Terminal access is disabled on the handheld.	L’accès au terminal est désactivé sur l’appareil portable.
+The scan found	L’analyse a trouvé
+This system	Ce système
+Upload cancelled after	Envoi annulé après
+Upload cancelled.	Envoi annulé.
+Upload failed	Échec de l’envoi
+Upload format check failed.	Échec de la vérification du format d’envoi.
+Uploaded	Envoyé
+Use Upload ZIP to extract a supported file.	Utilisez « Envoyer un ZIP » pour extraire un fichier pris en charge.
+ZIP conflict check timed out.	Le délai de vérification des conflits du ZIP a expiré.
+ZIP contains no uploadable files or folders.	Le ZIP ne contient aucun fichier ni dossier pouvant être envoyé.
+ZIP upload failed.	Échec de l’envoi du ZIP.
+accepts	accepte
+because that name is already in use	car ce nom est déjà utilisé
+Can't rename	Impossible de renommer
+failed	échec
+files for	fichiers pour
+from favorites	des favoris
+game	jeu
+games	jeux
+log files	fichiers journaux
+macOS artifacts	fichiers résiduels macOS
+not sorted	non trié
+selections will not be scanned as	sélections ne seront pas analysées en tant que
+sorted	trié
+to	vers
+to favorites	aux favoris
+total	au total
+Blocking type conflicts	Conflits de types bloquants
+Choose another extraction layout or include a file format supported by this system.	Choisissez une autre disposition d’extraction ou incluez un format de fichier pris en charge par ce système.
+Replaceable file conflicts	Conflits de fichiers pouvant être remplacés
+Some paths need attention before extraction can continue.	Certains chemins nécessitent votre attention avant de poursuivre l’extraction.
+This extraction does not contain a supported game entrypoint.	Cette extraction ne contient aucun point d’entrée de jeu pris en charge.
+This extraction would replace existing files.	Cette extraction remplacerait des fichiers existants.
+Unsupported ROM bundles	Lots de ROM non pris en charge
+Central Scrutinizer terminal	Terminal Central Scrutinizer
+Upload blocked because {path} already exists.	Envoi bloqué, car {path} existe déjà.
+Upload blocked because {path} conflicts with an existing file or folder.	Envoi bloqué, car {path} entre en conflit avec un fichier ou dossier existant.
+the destination	la destination
+Could not download {name}	Impossible de télécharger {name}
+Downloading {current}/{total}: {path}	Téléchargement de {current}/{total} : {path}
+Creating zip...	Création du ZIP…
+Current path	Chemin actuel
+Root	Racine
+ZIP {label} is too large to inspect safely.	Le ZIP {label} est trop volumineux pour être inspecté en toute sécurité.
+Disconnect failed	Échec de la déconnexion
+Malformed platforms stream	Flux des plateformes mal formé
+Platforms lookup failed	Échec de la recherche des plateformes
+Platforms stream ended before completion	Le flux des plateformes s’est terminé avant la fin
+Favorite update failed	Échec de la mise à jour des favoris
+Library rescan failed	Échec de la nouvelle analyse de la bibliothèque
+That name is already in use in this folder.	Ce nom est déjà utilisé dans ce dossier.
+The item you tried to rename no longer exists.	L’élément que vous avez essayé de renommer n’existe plus.
+Rename failed	Échec du renommage
+Delete failed	Échec de la suppression
+Read failed	Échec de la lecture
+Write failed	Échec de l’écriture
+Create folder failed	Échec de la création du dossier
+Could not tail log	Impossible de suivre le journal
+ZIP contains too many entries ({count}). Limit is {limit}.	Le ZIP contient trop d’entrées ({count}). La limite est de {limit}.
+ZIP expands to too much data ({size}). Limit is {limit}.	Le ZIP contient trop de données après décompression ({size}). La limite est de {limit}.
+ZIP file could not be read.	Impossible de lire le fichier ZIP.
+ZIP central directory could not be read.	Impossible de lire le répertoire central du ZIP.
+ZIP entry size could not be read.	Impossible de lire la taille de l’entrée ZIP.
+Couldn't load this image.	Impossible de charger cette image.
+Previous image	Image précédente
+Next image	Image suivante
+Game Info	Informations du jeu
+Titles and descriptions	Titres et descriptions
+Edit game info	Modifier les informations du jeu
+Edited	Modifié
+Title	Titre
+Description	Description
+Reset title	Réinitialiser le titre
+Reset description	Réinitialiser la description
+This title is too long.	Ce titre est trop long.
+Editing descriptions needs a newer version of Leaf.	La modification des descriptions nécessite une version plus récente de Leaf.
+Change the title and description the handheld shows for a game. Your files aren't renamed, so saves keep working.	Modifiez le titre et la description affichés par l’appareil portable pour un jeu. Les fichiers ne sont pas renommés, les sauvegardes continueront donc de fonctionner.
+Back to {name}	Retour à {name}
+Loading games...	Chargement des jeux…
+Search games	Rechercher des jeux
+Search games...	Rechercher des jeux…
+No games found.	Aucun jeu trouvé.
+Second card	Deuxième carte
+Show more ({count} left)	Afficher plus ({count} restants)
+Could not load this system's games.	Impossible de charger les jeux de ce système.
+Could not load this game's description.	Impossible de charger la description de ce jeu.
+Could not save your changes.	Impossible d’enregistrer vos modifications.
+This version of Leaf can't edit game info yet, or its library isn't ready.	Cette version de Leaf ne permet pas encore de modifier les informations du jeu, ou sa bibliothèque n’est pas prête.
+Leaf is scanning the library. Try again when the scan finishes.	Leaf analyse la bibliothèque. Réessayez lorsque l’analyse sera terminée.
+This game changed somewhere else, such as on the handheld. Your text is still here: save again to replace that change.	Ce jeu a été modifié ailleurs, par exemple sur l’appareil portable. Votre texte est toujours présent : enregistrez à nouveau pour remplacer cette modification.
+That game isn't available any more. The second card may have been swapped.	Ce jeu n’est plus disponible. La deuxième carte a peut-être été remplacée.
+Saved.	Enregistré.
+Saved. The handheld will show this after its next library refresh.	Enregistré. L’appareil portable affichera ce contenu après la prochaine actualisation de sa bibliothèque.
+Review changes	Vérifier les modifications
+Changes: {count}. Untick any you don't want.	Modifications : {count}. Décochez celles que vous ne souhaitez pas conserver.
+Titles shared by more than one game afterwards: {count}	Titres qui seront partagés par plusieurs jeux après modification : {count}
+Rows left out: {count}	Lignes ignorées : {count}
+No game with this file	Aucun jeu avec ce fichier
+From a different second card	Depuis une autre deuxième carte
+Too long	Trop long
+Would leave the title empty	Le titre deviendrait vide
+Listed more than once	Répertorié plusieurs fois
+This version of Leaf can't show its description	Cette version de Leaf ne peut pas afficher sa description
+Nothing would change.	Aucune modification ne serait effectuée.
+(empty)	(vide)
+Include {name}	Inclure {name}
+Apply changes ({count})	Appliquer les modifications ({count})
+That regular expression isn't valid.	Cette expression régulière n’est pas valide.
+Nothing was saved, because the undo copy couldn't be written to the SD card.	Aucun élément n’a été enregistré, car la copie de sauvegarde avant annulation n’a pas pu être écrite sur la carte SD.
+Changes saved: {count}.	Modifications enregistrées : {count}.
+The handheld will show them after its next library refresh.	L’appareil portable les affichera après la prochaine actualisation de sa bibliothèque.
+These changes can't be undone, because the undo copy couldn't be kept.	Ces modifications ne peuvent pas être annulées, car la copie de sauvegarde n’a pas pu être conservée.
+Nothing was saved, because some of these games changed since the preview. Please try again.	Aucun élément n’a été enregistré, car certains de ces jeux ont été modifiés depuis l’aperçu. Veuillez réessayer.
+Could not export this system's games.	Impossible d’exporter les jeux de ce système.
+That file needs source and rom_relpath columns, and a title or description column.	Ce fichier doit contenir les colonnes source et rom_relpath, ainsi qu’une colonne title ou description.
+Could not read that file.	Impossible de lire ce fichier.
+Changes undone: {count}.	Modifications annulées : {count}.
+Left alone because they changed since or their card is out ({count}): {names}	Laissés inchangés, car ces éléments ont été modifiés depuis ou leur carte est absente ({count}) : {names}
+Find and replace	Rechercher et remplacer
+Strip region and version tags	Supprimer les balises de région et de version
+Export CSV	Exporter au format CSV
+Import CSV	Importer un CSV
+CSV file to import	Fichier CSV à importer
+Undo last bulk change ({count})	Annuler la dernière modification groupée ({count})
+Find and replace and tag stripping act on the games shown below ({count}). Use the search to narrow them.	La recherche-remplacement et la suppression des balises s’appliquent aux jeux affichés ci-dessous ({count}). Utilisez la recherche pour affiner la sélection.
+Find	Rechercher
+Replace with	Remplacer par
+Regular expression	Expression régulière
+Match case	Respecter la casse
+Preview changes	Aperçu des modifications
+The handheld shows descriptions in the Grid home layout. Line breaks show as spaces there, and rescraping keeps your description.	L’appareil portable affiche les descriptions dans la disposition d’accueil en grille. Les sauts de ligne y sont affichés comme des espaces, et une nouvelle extraction des métadonnées conserve votre description.
+Order	Ordre
+Pinned	Épinglé
+Pin	Épingler
+Unpin	Désépingler
+Up one folder	Remonter d’un dossier
+Save order	Enregistrer l’ordre
+Discard changes	Abandonner les modifications
+Order saved.	Ordre enregistré.
+Order saved. The handheld will show it after its next library refresh.	Ordre enregistré. L’appareil portable l’affichera après la prochaine actualisation de sa bibliothèque.
+Could not load this system's order.	Impossible de charger l’ordre de ce système.
+Nothing was saved, because this list changed somewhere else. It's been reloaded, so please try again.	Aucun élément n’a été enregistré, car cette liste a été modifiée ailleurs. Elle a été rechargée ; veuillez réessayer.
+Pinned rows come first on the handheld, in this order. Everything else stays sorted.	Les lignes épinglées apparaissent en premier sur l’appareil portable, dans cet ordre. Tous les autres éléments restent triés.
+A game pinned inside a folder also rises if you turn Show Folders off.	Un jeu épinglé dans un dossier remonte également dans la liste si vous désactivez l’option Afficher les dossiers.
+Show Folders is off on the handheld, so this is one flat list.	L’option Afficher les dossiers est désactivée sur l’appareil portable : il s’agit donc d’une liste unique.
+Nothing pinned here. Pin a row below to move it to the top.	Aucun élément n’est épinglé ici. Épinglez une ligne ci-dessous pour la déplacer en haut de la liste.
+Save or discard before opening another folder.	Enregistrez ou abandonnez les modifications avant d’ouvrir un autre dossier.
+Search this list	Rechercher dans cette liste
+Search this list...	Rechercher dans cette liste…
+No other rows here.	Aucune autre ligne ici.
+Move {name} up	Déplacer {name} vers le haut
+Move {name} down	Déplacer {name} vers le bas
+Unpin {name}	Désépingler {name}
+Open {name}	Ouvrir {name}
+Pin {name}	Épingler {name}

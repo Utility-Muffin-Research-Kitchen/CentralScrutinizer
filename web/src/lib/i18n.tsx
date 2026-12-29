@@ -1,20 +1,23 @@
 "use client";
 
 import { createContext, useContext, useEffect, useState, type ReactNode } from "react";
+import frFR from "../i18n/fr_FR.json";
 import zhCN from "../i18n/zh_CN.json";
 
-export type Language = "en" | "zh_CN";
+export type Language = "en" | "fr_FR" | "zh_CN";
 type Dictionary = Record<string, string>;
 
-const dictionaries: Record<Language, Dictionary> = { en: {}, zh_CN: zhCN };
+const dictionaries: Record<Language, Dictionary> = { en: {}, fr_FR: frFR, zh_CN: zhCN };
 const I18nContext = createContext<{ language: Language; t: (key: string) => string }>({
   language: "en",
   t: (key) => key,
 });
 
 export function normalizeLanguage(language: string | undefined): Language {
-  const normalized = language?.trim().toLowerCase();
-  return normalized === "zh" || normalized === "zh-cn" || normalized === "zh_cn" ? "zh_CN" : "en";
+  const normalized = language?.trim().toLowerCase().replace("-", "_");
+  if (normalized === "zh" || normalized === "zh_cn") return "zh_CN";
+  if (normalized === "fr" || normalized === "fr_fr") return "fr_FR";
+  return "en";
 }
 
 export function I18nProvider({ children }: { children: ReactNode }) {
@@ -32,7 +35,7 @@ export function I18nProvider({ children }: { children: ReactNode }) {
   }, []);
   const dictionary = dictionaries[language];
   useEffect(() => {
-    document.documentElement.lang = language === "zh_CN" ? "zh-CN" : "en";
+    document.documentElement.lang = language.replace("_", "-");
   }, [language]);
   return <I18nContext.Provider value={{ language, t: (key) => dictionary[key] ?? key }}>{children}</I18nContext.Provider>;
 }

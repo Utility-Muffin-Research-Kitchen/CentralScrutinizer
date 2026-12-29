@@ -15,7 +15,7 @@ typedef struct cs_ui_model {
     int trusted_browser_count;
     int terminal_enabled;
     int is_offline;
-    char status_message[128];
+    char status_message[384];
 } cs_ui_model;
 
 struct cs_app;
